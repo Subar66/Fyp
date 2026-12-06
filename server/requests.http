@@ -1,0 +1,11 @@
+### Use with the "REST Client" VS Code extension (click "Send Request")
+@baseUrl = http://localhost:5001/api
+
+### Health check
+GET {{baseUrl}}/health
+
+### Admin area without a token -> 401
+GET {{baseUrl}}/admin
+
+### Rank module placeholder -> 501 until built
+GET {{baseUrl}}/rank

@@ -1,0 +1,20 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.tabSize": 2,
+  "editor.codeActionsOnSave": { "source.fixAll.eslint": "explicit" },
+  "eslint.useFlatConfig": true,
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "package-lock.json": true
+  },
+  "css.lint.unknownAtRules": "ignore",
+  "emmet.includeLanguages": { "javascript": "javascriptreact" },
+  "tailwindCSS.includeLanguages": { "javascript": "javascript", "javascriptreact": "javascript" },
+  "[sql]": { "editor.defaultFormatter": null, "editor.formatOnSave": false },
+  "[markdown]": { "editor.formatOnSave": false }
+}

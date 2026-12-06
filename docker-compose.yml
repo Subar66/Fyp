@@ -1,0 +1,22 @@
+# Local PostgreSQL for development.  Start with:  npm run db:up
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: rallyrank-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: rallyrank
+      POSTGRES_PASSWORD: rallyrank
+      POSTGRES_DB: rallyrank
+    ports:
+      - '5432:5432'
+    volumes:
+      - rallyrank_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U rallyrank -d rallyrank']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  rallyrank_pgdata:
