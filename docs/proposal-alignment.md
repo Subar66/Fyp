@@ -1,0 +1,44 @@
+# Proposal alignment (submitted 22 Nov 2026)
+
+What the submitted proposal commits to, and where it lives in the code. Keep this up to date and use
+it in the final report ("Appendix A: Requirements Traceability").
+
+## Architecture (Proposal 3.A, 4.B)
+
+| Proposal says                         | Implemented as                                                 |
+| ------------------------------------- | -------------------------------------------------------------- |
+| React.js + JavaScript web/PWA         | `client/` (Vite + React). Tailwind CSS is used for styling     |
+| "Node.js and PHP REST API"            | `server/` (Node/Express) **and** `php-api/` (PHP 8.3)          |
+| JWT, RBAC, validation, ranking engine | Node: auth, rank engine, validation. PHP verifies the same JWT |
+| PostgreSQL                            | `server/src/db/migrations/*.sql`                               |
+| Socket.IO notifications               | `server/src/index.js`                                          |
+| Cloudinary, Leaflet + OpenStreetMap   | to do (B3 map, profile/product images)                         |
+| Supertest + browser testing           | `server/tests/`                                                |
+
+### Which service owns which module
+
+| Module           | Service | Why                                                |
+| ---------------- | ------- | -------------------------------------------------- |
+| Auth, Rank, Play | Node    | Ranking engine, notifications, Socket.IO           |
+| Talk, Admin      | Node    | Moderation + real-time updates, admin RBAC         |
+| Book, Shop       | PHP     | Transactional CRUD (slots, bookings, cart, orders) |
+
+The browser only calls Node (`/api/...`). Node forwards `/api/book/*` and `/api/shop/*` to PHP, which
+checks the same JWT (`JWT_SECRET`) and uses the same PostgreSQL database.
+
+## Data model decisions that come from the proposal
+
+- Ranking categories are a table (`ranking_categories`), not a fixed list, because the proposal says
+  "configurable future categories".
+- `matches.status`: pending, confirmed, disputed, voided. A disputed match is frozen until an
+  administrator resolves it.
+- `matches.is_flagged`: "suspicious or repeated matches are flagged for review".
+- `users.email_verified`: "verified accounts".
+- One active booking per court slot is enforced by the database itself.
+
+## Commitments to remember for the viva
+
+1. Checkout is simulated - no real payments.
+2. Ranking is rule-based and deterministic (same input, same result); Elo/Glicko is future scope.
+3. Success is measured by the 10 MVP acceptance criteria (Appendix B).
+4. JWT needs token expiry **and logout handling** (Proposal 4.C) - plan this in task A4.

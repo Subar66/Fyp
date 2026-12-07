@@ -36,11 +36,21 @@ export default function Home() {
               ok={data?.db === 'up'}
               label={data?.db === 'up' ? 'Database connected' : 'Database not connected'}
             />
+            <StatusPill
+              ok={data?.php === 'up'}
+              label={data?.php === 'up' ? 'PHP service connected' : 'PHP service not running'}
+            />
           </div>
         )}
         {error && (
           <p className="mt-3 text-sm text-red-700">
             {error.message}. Is the API running? Try <code>npm run dev</code>.
+          </p>
+        )}
+        {data && data.php === 'down' && (
+          <p className="mt-3 text-sm text-amber-700">
+            The PHP service (Book and Shop) is not running. Run <code>npm run db:up</code> to start
+            it in Docker.
           </p>
         )}
         {data?.db === 'down' && (

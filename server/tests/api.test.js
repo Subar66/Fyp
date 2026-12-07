@@ -13,6 +13,7 @@ describe('health', () => {
     expect(res.status).toBe(200);
     expect(res.body.status).toBe('ok');
     expect(['up', 'down']).toContain(res.body.db);
+    expect(['up', 'down']).toContain(res.body.php);
   });
 });
 
@@ -23,10 +24,18 @@ describe('routing', () => {
     expect(res.body.error).toMatch(/not found/i);
   });
 
-  it('module placeholders respond 501 until implemented', async () => {
+  it('Node module placeholders respond 501 until implemented', async () => {
     const res = await request(app).get('/api/rank');
     expect(res.status).toBe(501);
     expect(res.body.module).toBe('rank');
+  });
+
+  it('Book and Shop are proxied to PHP (502 JSON if PHP is down, 501 if up)', async () => {
+    for (const path of ['/api/book', '/api/shop']) {
+      const res = await request(app).get(path);
+      expect([501, 502]).toContain(res.status);
+      expect(res.headers['content-type']).toMatch(/json/);
+    }
   });
 });
 

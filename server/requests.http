@@ -9,3 +9,12 @@ GET {{baseUrl}}/admin
 
 ### Rank module placeholder -> 501 until built
 GET {{baseUrl}}/rank
+
+### PHP-served Book module through the Node proxy -> 501 until built (or 502 if PHP is down)
+GET {{baseUrl}}/book
+
+### Shop module (PHP) -> 501 until built
+GET {{baseUrl}}/shop
+
+### Token check by PHP: needs "Authorization: Bearer <token>" (login arrives with task A4)
+GET {{baseUrl}}/book/whoami

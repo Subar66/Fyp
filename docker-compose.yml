@@ -1,4 +1,4 @@
-# Local PostgreSQL for development.  Start with:  npm run db:up
+# Local PostgreSQL + PHP API for development.  Start with:  npm run db:up
 services:
   db:
     image: postgres:16-alpine
@@ -17,6 +17,24 @@ services:
       interval: 5s
       timeout: 5s
       retries: 10
+
+  # PHP API: owns the Book and Shop modules (the proposal's "Node.js + PHP REST API").
+  # Node proxies /api/book and /api/shop to this container.
+  php:
+    build: ./php-api
+    container_name: rallyrank-php
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file:
+      - ./server/.env # same JWT_SECRET as the Node API (run `npm run setup` first)
+    environment:
+      DATABASE_URL: postgres://rallyrank:rallyrank@db:5432/rallyrank
+    ports:
+      - '8000:8000'
+    volumes:
+      - ./php-api:/app # edit PHP files and just refresh - no rebuild needed
 
 volumes:
   rallyrank_pgdata:

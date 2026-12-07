@@ -19,11 +19,13 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "db:up": "docker compose up -d db",
+    "db:up": "docker compose up -d --build",
     "db:down": "docker compose down",
     "db:migrate": "npm run migrate -w server",
     "db:seed": "npm run seed -w server",
-    "db:reset": "npm run reset -w server"
+    "db:reset": "npm run reset -w server",
+    "php:logs": "docker compose logs -f php",
+    "php:local": "php -S localhost:8000 -t php-api/public php-api/public/index.php"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",

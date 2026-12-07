@@ -20,6 +20,7 @@ async function main() {
       [name, email, hash, role, location],
     );
   }
+  await pool.query(`UPDATE users SET email_verified = TRUE WHERE email LIKE '%@rallyrank.test'`);
   const id = async (email) =>
     (await pool.query('SELECT id FROM users WHERE email = $1', [email])).rows[0].id;
   const [p1, p2, manager, seller] = await Promise.all([
@@ -31,8 +32,9 @@ async function main() {
 
   for (const player of [p1, p2]) {
     await pool.query(
-      `INSERT INTO rankings (user_id, category) VALUES ($1, 'singles')
-       ON CONFLICT (user_id, category) DO NOTHING`,
+      `INSERT INTO rankings (user_id, category_id)
+       SELECT $1, id FROM ranking_categories WHERE code = 'singles'
+       ON CONFLICT (user_id, category_id) DO NOTHING`,
       [player],
     );
   }
