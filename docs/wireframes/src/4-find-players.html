@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>4. Find players</title>
+    <link rel="stylesheet" href="wireframe.css" />
+  </head>
+  <body>
+    <h1>4. Find players</h1>
+    <p class="sub">Story US14. Task RP6. Also shows where a challenge (US17, Could) would start.</p>
+    <div class="row">
+      <figure>
+        <figcaption>13. Search</figcaption>
+        <div class="screen">
+          <div class="bar"><span>RallyRank</span><span>(2) Me</span></div>
+          <div class="body">
+            <b>Find players</b>
+            <div class="in">Search by name</div>
+            <div class="two">
+              <div>
+                <label>Location</label>
+                <div class="in">Kathmandu</div>
+              </div>
+              <div>
+                <label>Category</label>
+                <div class="in">Singles</div>
+              </div>
+            </div>
+            <div class="card line">
+              <div class="line" style="justify-content: flex-start">
+                <div class="av"></div>
+                <div>
+                  <b>Player B</b>
+                  <div class="small">Kathmandu, 235 pts</div>
+                </div>
+              </div>
+              <span class="chip">View</span>
+            </div>
+            <div class="card line">
+              <div class="line" style="justify-content: flex-start">
+                <div class="av"></div>
+                <div>
+                  <b>Player D</b>
+                  <div class="small">Kathmandu, 180 pts</div>
+                </div>
+              </div>
+              <span class="chip">View</span>
+            </div>
+            <div class="card line">
+              <div class="line" style="justify-content: flex-start">
+                <div class="av"></div>
+                <div>
+                  <b>Player E</b>
+                  <div class="small">Kathmandu, 90 pts</div>
+                </div>
+              </div>
+              <span class="chip">View</span>
+            </div>
+          </div>
+          <div class="tabs">
+            <span class="">Rank</span><span class="on">Play</span><span class="">Book</span
+            ><span class="">Shop</span><span class="">Talk</span>
+          </div>
+        </div>
+        <p class="note">
+          Points shown are for the chosen category. Email addresses are never shown.
+        </p>
+      </figure>
+      <figure>
+        <figcaption>14. Player page</figcaption>
+        <div class="screen">
+          <div class="bar"><span>&lt; Player B</span></div>
+          <div class="body">
+            <div class="line" style="justify-content: flex-start">
+              <div class="av big"></div>
+              <div>
+                <b>Player B</b>
+                <div class="small">Kathmandu</div>
+              </div>
+            </div>
+            <table>
+              <tr>
+                <th>Category</th>
+                <th>Played</th>
+                <th>Points</th>
+              </tr>
+              <tr>
+                <td>Singles</td>
+                <td>12</td>
+                <td>235</td>
+              </tr>
+            </table>
+            <b>Recent matches</b>
+            <div class="card small">Lost 7-11 v Player A, 19 Dec</div>
+            <div class="end"></div>
+            <div class="btn main">Enter a match</div>
+            <div class="btn">Challenge (Could)</div>
+          </div>
+          <div class="tabs">
+            <span class="">Rank</span><span class="on">Play</span><span class="">Book</span
+            ><span class="">Shop</span><span class="">Talk</span>
+          </div>
+        </div>
+        <p class="note">"Enter a match" opens screen 5 with this opponent filled in.</p>
+      </figure>
+      <figure>
+        <figcaption>15. No results</figcaption>
+        <div class="screen">
+          <div class="bar"><span>RallyRank</span><span>(2) Me</span></div>
+          <div class="body">
+            <b>Find players</b>
+            <div class="in">Sita</div>
+            <div class="two">
+              <div>
+                <label>Location</label>
+                <div class="in">Pokhara</div>
+              </div>
+              <div>
+                <label>Category</label>
+                <div class="in">Singles</div>
+              </div>
+            </div>
+            <div class="msg center" style="margin-top: 40px">
+              No players found.<br />Try another name or clear the filters.
+            </div>
+            <div class="btn">Clear filters</div>
+          </div>
+          <div class="tabs">
+            <span class="">Rank</span><span class="on">Play</span><span class="">Book</span
+            ><span class="">Shop</span><span class="">Talk</span>
+          </div>
+        </div>
+        <p class="note"><b>Empty state.</b></p>
+      </figure>
+    </div>
+  </body>
+</html>
