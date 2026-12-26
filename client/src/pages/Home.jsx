@@ -1,16 +1,8 @@
+import { Badge, Card } from '../components/ui.jsx';
 import { useHealth } from '../hooks/useHealth.js';
 
 function StatusPill({ ok, label }) {
-  return (
-    <span
-      className={`inline-flex items-center gap-2 rounded-full px-3 py-1 text-sm font-medium ${
-        ok ? 'bg-brand-100 text-brand-700' : 'bg-red-100 text-red-700'
-      }`}
-    >
-      <span className={`h-2 w-2 rounded-full ${ok ? 'bg-brand-600' : 'bg-red-600'}`} />
-      {label}
-    </span>
-  );
+  return <Badge kind={ok ? 'success' : 'error'}>{label}</Badge>;
 }
 
 export default function Home() {
@@ -19,15 +11,14 @@ export default function Home() {
   return (
     <div className="space-y-6">
       <section>
-        <h1 className="text-3xl font-bold">Welcome to RallyRank</h1>
+        <h1 className="text-2xl font-bold">Welcome to RallyRank</h1>
         <p className="mt-2 text-slate-600">
           Verified pickleball rankings, player discovery, court booking, a shop and communities in
           one app.
         </p>
       </section>
 
-      <section className="rounded-lg border bg-white p-5 shadow-sm">
-        <h2 className="font-semibold">Environment check (Task A3)</h2>
+      <Card title="Environment check">
         {loading && <p className="mt-3 text-sm text-slate-500">Checking the API...</p>}
         {!loading && (
           <div className="mt-3 flex flex-wrap gap-3">
@@ -59,7 +50,7 @@ export default function Home() {
             <code>npm run db:migrate</code>.
           </p>
         )}
-      </section>
+      </Card>
     </div>
   );
 }

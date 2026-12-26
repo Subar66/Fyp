@@ -6,9 +6,15 @@
   --color-brand-500: #22c55e;
   --color-brand-600: #16a34a;
   --color-brand-700: #15803d;
+  --color-brand-800: #166534;
   --color-court: #1e3a8a;
 }
 
 body {
   @apply bg-slate-50 text-slate-800 antialiased;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-amber-500);
+  outline-offset: 2px;
 }

@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>6. Shop and simulated checkout</title>
+    <link rel="stylesheet" href="wireframe.css" />
+  </head>
+  <body>
+    <h1>6. Shop and simulated checkout</h1>
+    <p class="sub">Stories US23 to US27. Tasks SH1 to SH4.</p>
+    <div class="row">
+      <figure>
+        <figcaption>21. Products</figcaption>
+        <div class="screen">
+          <div class="bar"><span>RallyRank</span><span>Cart (2)</span></div>
+          <div class="body">
+            <div>
+              <label>Search</label>
+              <div class="in">Paddle</div>
+            </div>
+            <div class="chips">
+              <span class="chip on">All</span><span class="chip">Paddles</span
+              ><span class="chip">Balls</span><span class="chip">Shoes</span>
+            </div>
+            <div class="two">
+              <div class="card">
+                <div class="pic"></div>
+                <b>Paddle A</b>
+                <div class="small">Rs 8,500</div>
+              </div>
+              <div class="card">
+                <div class="pic"></div>
+                <b>Paddle B</b>
+                <div class="small">Rs 6,000</div>
+              </div>
+            </div>
+            <div class="two">
+              <div class="card">
+                <div class="pic"></div>
+                <b>Balls (3)</b>
+                <div class="small">Rs 900</div>
+              </div>
+              <div class="card">
+                <div class="pic"></div>
+                <b>Shoes</b>
+                <div class="small">Sold out</div>
+              </div>
+            </div>
+          </div>
+          <div class="tabs">
+            <span>Rank</span><span>Play</span><span>Book</span><span class="on">Shop</span
+            ><span>Talk</span>
+          </div>
+        </div>
+        <p class="note">Every card has the same fields: photo, name, price and stock state.</p>
+      </figure>
+      <figure>
+        <figcaption>22. Product</figcaption>
+        <div class="screen">
+          <div class="bar"><span>&lt; Products</span><span>Cart (2)</span></div>
+          <div class="body">
+            <div class="pic tall"></div>
+            <b>Paddle A</b>
+            <div class="line">
+              <div>Rs 8,500</div>
+              <div>10 in stock</div>
+            </div>
+            <div class="small">Sold by Seller A</div>
+            <p>Short description of the paddle.</p>
+            <div>
+              <label>Quantity</label>
+              <div class="in">1</div>
+            </div>
+            <div class="btn main end">Add to cart</div>
+          </div>
+          <div class="tabs">
+            <span>Rank</span><span>Play</span><span>Book</span><span class="on">Shop</span
+            ><span>Talk</span>
+          </div>
+        </div>
+        <p class="note">The quantity cannot be more than the stock.</p>
+      </figure>
+      <figure>
+        <figcaption>23. Cart and checkout</figcaption>
+        <div class="screen">
+          <div class="bar"><span>&lt; Cart</span></div>
+          <div class="body">
+            <table>
+              <tr>
+                <th>Item</th>
+                <th>Total</th>
+              </tr>
+              <tr>
+                <td>Paddle A x 1</td>
+                <td>Rs 8,500</td>
+              </tr>
+              <tr>
+                <td>Balls (3) x 1</td>
+                <td>Rs 900</td>
+              </tr>
+              <tr>
+                <td><b>Total</b></td>
+                <td><b>Rs 9,400</b></td>
+              </tr>
+            </table>
+            <div class="msg"><b>Practice checkout.</b> No real payment is taken.</div>
+            <div class="btn main end">Place order</div>
+          </div>
+          <div class="tabs">
+            <span>Rank</span><span>Play</span><span>Book</span><span class="on">Shop</span
+            ><span>Talk</span>
+          </div>
+        </div>
+        <p class="note">
+          <b>Rules:</b> the server works out the total and checks stock again. Two sellers means two
+          orders.
+        </p>
+      </figure>
+      <figure>
+        <figcaption>24. My orders</figcaption>
+        <div class="screen">
+          <div class="bar"><span>RallyRank</span><span>(2) Me</span></div>
+          <div class="body">
+            <div class="card">
+              <div class="line">
+                <div><b>Order 12</b></div>
+                <div>Shipped</div>
+              </div>
+              <div class="small">8 March, 1 item, Rs 8,500</div>
+              <div class="small">Paddle A x 1</div>
+            </div>
+            <div class="card">
+              <div class="line">
+                <div><b>Order 9</b></div>
+                <div>Delivered</div>
+              </div>
+              <div class="small">2 March, 1 item, Rs 900</div>
+              <div class="small">Balls (3) x 1</div>
+            </div>
+          </div>
+          <div class="tabs">
+            <span>Rank</span><span>Play</span><span>Book</span><span class="on">Shop</span
+            ><span>Talk</span>
+          </div>
+        </div>
+        <p class="note">Prices are the ones paid at the time, even if the product changes later.</p>
+      </figure>
+      <figure>
+        <figcaption>25. My shop (seller)</figcaption>
+        <div class="screen">
+          <div class="bar"><span>RallyRank</span><span>My shop</span></div>
+          <div class="body">
+            <div class="chips">
+              <span class="chip on">Products</span><span class="chip">Orders</span>
+            </div>
+            <div class="btn main">+ Add product</div>
+            <table>
+              <tr>
+                <th>Product</th>
+                <th>Stock</th>
+              </tr>
+              <tr>
+                <td>Paddle A</td>
+                <td>10</td>
+              </tr>
+              <tr>
+                <td>Balls (3)</td>
+                <td>50</td>
+              </tr>
+              <tr>
+                <td>Shoes (hidden)</td>
+                <td>0</td>
+              </tr>
+            </table>
+            <b>New orders</b>
+            <div class="card">
+              <div class="line">
+                <div><b>Order 12</b></div>
+                <div>Paid (practice)</div>
+              </div>
+              <div class="small">Paddle A x 1, Rs 8,500</div>
+              <div class="small">Commission (10%): Rs 850</div>
+              <div class="small"><b>You receive: Rs 7,650</b></div>
+              <div class="btn">Mark as shipped</div>
+            </div>
+          </div>
+        </div>
+        <p class="note">
+          <b>Rules:</b> own products and orders only. RallyRank keeps a commission. All payments are
+          simulated.
+        </p>
+      </figure>
+    </div>
+  </body>
+</html>
