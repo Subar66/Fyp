@@ -1,19 +1,24 @@
+import { Card } from '../components/ui.jsx';
+
+// Sprint numbers follow the sprint plan.
 const INFO = {
-  rank: ['Rank', 'Verified match recording, ranking engine, leaderboards (Sprints 2-3)'],
-  play: ['Play', 'Player search, challenges, open games (Sprint 3)'],
-  book: ['Book', 'Venues, court slots, booking and cancellation (Sprints 3-4)'],
-  shop: ['Shop', 'Catalogue, cart, simulated checkout, orders (Sprint 4)'],
-  talk: ['Talk', 'Communities, posts, comments, reactions (Sprints 4-5)'],
-  admin: ['Admin', 'Users, disputes, moderation, analytics (Sprint 5)'],
+  rank: ['Rank', 'Match entry, opponent confirmation and leaderboards (Sprints 3-4)'],
+  play: ['Play', 'Player search, challenges and open games (Sprint 4)'],
+  book: ['Book', 'Venues, court slots, booking and cancellation (Sprints 4-5)'],
+  shop: ['Shop', 'Catalogue, cart, simulated checkout and orders (Sprints 5-6)'],
+  talk: ['Talk', 'Communities, posts, comments and reactions (Sprints 6-7)'],
+  admin: ['Admin', 'Users, disputes, moderation and analytics (Sprints 7-8)'],
+  manageVenue: ['My venue', 'Manage your venues and court slots (Sprint 4)'],
+  manageShop: ['My shop', 'Manage your products and orders (Sprints 5-6)'],
 };
 
 export default function ModulePage({ module }) {
   const [title, plan] = INFO[module];
   return (
-    <div className="rounded-lg border border-dashed bg-white p-8 text-center">
+    <Card>
       <h1 className="text-2xl font-bold">{title}</h1>
-      <p className="mt-2 text-slate-600">Not built yet.</p>
-      <p className="mt-1 text-sm text-slate-500">{plan}</p>
-    </div>
+      <p className="mt-2">Not built yet.</p>
+      <p className="mt-1 text-sm text-slate-600">{plan}</p>
+    </Card>
   );
 }

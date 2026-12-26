@@ -60,7 +60,7 @@ credentials, edit `DATABASE_URL` in `server/.env` (PHP reads the same file).
 | Command                           | What it does                                        |
 | --------------------------------- | --------------------------------------------------- |
 | `npm run dev`                     | Start API + client with auto-reload                 |
-| `npm test`                        | API tests (health, routing, role-based access)      |
+| `npm test`                        | API tests (login, logout, roles in Node and PHP)    |
 | `npm run lint` / `npm run format` | Check code / auto-format everything                 |
 | `npm run build`                   | Production build of the client                      |
 | `npm run db:migrate`              | Apply new SQL files from `server/src/db/migrations` |
@@ -71,6 +71,9 @@ In VS Code: **Terminal > Run Task...** lists the same actions. **Run and Debug (
 "Debug API (Node)", "Debug Client (Chrome)" and "Debug API tests". For client debugging, start
 `npm run dev -w client` first. Open `server/requests.http` and click **Send Request** to try the API
 (REST Client extension).
+
+The tests need PostgreSQL running (`npm run db:up`) and PHP installed on your computer
+(`brew install php` on macOS). They use their own database, `rallyrank_test`, so your data is not touched.
 
 ## 4. Project structure
 
@@ -87,7 +90,7 @@ rallyrank/
       modules/           rank, play, talk, admin  (Book and Shop live in php-api/)
       routes/            /api router + health check
     tests/               Vitest + Supertest
-  docs/                  ranking rules + API route list templates (tasks P3, A2)
+  docs/                  ranking rules, user stories, API design, wireframes, style guide
   .vscode/               settings, extensions, debug configs, tasks
 ```
 
