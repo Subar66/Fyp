@@ -38,7 +38,7 @@ checks the same JWT (`JWT_SECRET`) and uses the same PostgreSQL database.
 
 ## Commitments to remember for the viva
 
-1. Checkout is simulated - no real payments. RallyRank collects the total, keeps a commission and owes the
+1. Checkout is simulated - no real payments. RallyRank collects the total, keeps a 10% commission and owes the
    rest to the seller, but all of this is only recorded. A real payment gateway is future scope.
 2. Ranking is rule-based and deterministic (same input, same result); Elo/Glicko is future scope.
 3. Success is measured by the 10 MVP acceptance criteria (Appendix B).

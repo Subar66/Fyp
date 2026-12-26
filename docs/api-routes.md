@@ -301,7 +301,7 @@ change the status of their own order without changing the other seller's.
 4. If the order is cancelled, the buyer gets the full total back and the seller gets no payout.
 
 `commission` = `total` x the rate, rounded to two decimals. `seller_payout` = `total` - `commission`, so the
-two always add up. The rate is one setting (10% in this example). It is saved on each order, so changing
+two always add up. The rate is one setting (10%). It is saved on each order, so changing
 it later does not change old orders. Only the seller and administrators see the commission and payout.
 
 `GET /shop/manage/orders` item:
@@ -390,5 +390,4 @@ AD3.
 
 ## 9. To agree with the supervisor
 
-1. What commission rate should RallyRank use? The examples use 10%.
-2. Is a one-hour login long enough for the prototype? After that the user logs in again.
+1. Is a one-hour login long enough for the prototype? After that the user logs in again.
