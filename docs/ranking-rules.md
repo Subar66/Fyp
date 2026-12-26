@@ -13,7 +13,7 @@ A match gives points only when all of these are true:
 2. Every player fits the category's gender rule (men's, women's or mixed doubles).
 3. The player who submits the match played in it.
 4. The score is valid (section 2).
-5. An opponent has confirmed the score (section 6).
+5. Every opponent has confirmed the score: one in singles, both in doubles (section 6).
 6. The match is not disputed, voided or waiting for a repeat-match review (sections 6 and 7).
 
 One match is **one game**. A best-of-three is entered as separate games.
@@ -60,23 +60,25 @@ Then:
 
 ## 6. Confirmation and disputes
 
-| Step                                           | Match status        | Points       |
-| ---------------------------------------------- | ------------------- | ------------ |
-| A player submits the score                     | `pending`           | none         |
-| Nobody on the other team has answered          | stays `pending`     | none         |
-| One opponent confirms                          | `confirmed`         | applied once |
-| An opponent disputes it before it is confirmed | `disputed` (frozen) | none         |
-| Admin accepts or corrects the disputed score   | `confirmed`         | applied once |
-| Admin cancels the match                        | `voided`            | none         |
+| Step                                            | Match status        | Points       |
+| ----------------------------------------------- | ------------------- | ------------ |
+| A player submits the score                      | `pending`           | none         |
+| No opponent has answered                        | stays `pending`     | none         |
+| Doubles: only one opponent has confirmed        | stays `pending`     | none         |
+| Every opponent has confirmed                    | `confirmed`         | applied once |
+| Any opponent disputes it before it is confirmed | `disputed` (frozen) | none         |
+| Admin accepts or corrects the disputed score    | `confirmed`         | applied once |
+| Admin cancels the match                         | `voided`            | none         |
 
 - The submitter and their partner cannot confirm their own result.
-- In doubles, **one** opponent is enough to confirm. (To be agreed, see section 11.)
+- In doubles, **both** opponents must confirm. If one confirms and the other disputes, the match is
+  disputed. Each answer is saved in `match_players.confirmed_at`.
 
 ## 7. Repeated matches
 
 Players could agree to play or invent many matches to collect points. So:
 
-- When a match is confirmed by an opponent, count the matches already confirmed in the **last 7 days**
+- When the last opponent confirms a match, count the matches already confirmed in the **last 7 days**
   with exactly the same players in the same category. In doubles, swapping partners among the same four
   people still counts as the same players.
 - If there are already **3**, this match is flagged. It stays `pending` with `is_flagged = true` and a
@@ -120,6 +122,7 @@ Matches that give no points:
 | ---------------------------------------------------------- | ------------------------------------ |
 | Score entered as 10-10                                     | Rejected, not saved                  |
 | Submitted, but no opponent has answered                    | `pending`, no points                 |
+| Doubles, and only one opponent has confirmed               | `pending`, no points                 |
 | Opponent disputes the score                                | `disputed`, frozen for the admin     |
 | 4th match between the same players in a category in 7 days | Flagged, `pending`, admin reviews it |
 
@@ -141,9 +144,10 @@ Known limitations, to discuss in the final report:
 
 ## 11. To agree with the supervisor
 
-1. In doubles, is one opponent's confirmation enough, or must both confirm?
-2. Are the point values and the 100-point gap reasonable for the prototype?
-3. Is "more than 3 matches in 7 days" a fair limit before an admin review?
+1. Are the point values and the 100-point gap reasonable for the prototype?
+2. Is "more than 3 matches in 7 days" a fair limit before an admin review?
+
+Agreed: in doubles, both opponents must confirm.
 
 ## 12. Notes for the ranking engine (RP4)
 

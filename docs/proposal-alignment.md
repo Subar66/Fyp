@@ -38,7 +38,9 @@ checks the same JWT (`JWT_SECRET`) and uses the same PostgreSQL database.
 
 ## Commitments to remember for the viva
 
-1. Checkout is simulated - no real payments.
+1. Checkout is simulated - no real payments. RallyRank collects the total, keeps a commission and owes the
+   rest to the seller, but all of this is only recorded. A real payment gateway is future scope.
 2. Ranking is rule-based and deterministic (same input, same result); Elo/Glicko is future scope.
 3. Success is measured by the 10 MVP acceptance criteria (Appendix B).
-4. JWT needs token expiry **and logout handling** (Proposal 4.C) - plan this in task A4.
+4. JWT has token expiry **and logout handling** (Proposal 4.C). Logout stores the token's id in
+   `revoked_tokens`, and both Node and PHP refuse it from then on (task A4).

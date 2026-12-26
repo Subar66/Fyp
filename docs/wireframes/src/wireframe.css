@@ -195,3 +195,30 @@ th:last-child {
 .end {
   margin-top: auto;
 }
+.row + .row {
+  margin-top: 30px;
+}
+.map,
+.pic {
+  height: 90px;
+  background: #eee;
+  border: 1px dashed #888;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+}
+.pic {
+  height: 60px;
+  margin-bottom: 6px;
+}
+.pic.tall {
+  height: 130px;
+}
+.card p {
+  margin: 6px 0;
+}
+.card .btn {
+  margin-top: 8px;
+  padding: 6px;
+}

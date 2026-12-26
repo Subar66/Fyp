@@ -1,9 +1,10 @@
-# Player wireframes (Task R2)
+# Wireframes (Tasks R2 and R3)
 
 **Status:** draft for supervisor review. Low-detail wireframes: they show content and steps, not final
 colours or fonts (those belong to the style guide, task R4).
 
-Screens are drawn for a phone first. Screen 12 shows how the layout changes on a desktop.
+Pages 1 to 4 are task R2 (accounts, Rank and Play). Pages 5 to 8 are task R3 (Book, Shop, Talk and Admin).
+Screens are drawn for a phone first. Screen 12 and the Admin screens are drawn for a desktop.
 
 ## 1. Account and profile
 
@@ -21,7 +22,23 @@ Screens are drawn for a phone first. Screen 12 shows how the layout changes on a
 
 ![Player search, player page and no results](4-find-players.png)
 
-## How the screens connect
+## 5. Venues and court booking
+
+![Venues, slots, slot taken, my bookings, venue manager](5-book.png)
+
+## 6. Shop
+
+![Products, product, cart, my orders, seller](6-shop.png)
+
+## 7. Communities
+
+![Communities, community page, comments, report](7-talk.png)
+
+## 8. Admin
+
+![Overview, users, resolve a dispute, reported content](8-admin.png)
+
+## How the Rank and Play screens connect
 
 ```mermaid
 flowchart LR
@@ -38,5 +55,7 @@ flowchart LR
   done --> board
   done --> history[11 Match history]
 ```
+
+The menu for all modules is in the navigation map in `docs/style-guide.md`.
 
 The editable versions are the HTML files in `src/`. The images are screenshots of those pages.

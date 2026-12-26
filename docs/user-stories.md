@@ -1,6 +1,6 @@
 # User stories and acceptance criteria (Task R1)
 
-**Status:** draft for supervisor review. Covers the 4 roles and 6 modules in the submitted proposal.
+**Status:** approved. Covers the 4 roles and 6 modules in the submitted proposal.
 
 - **Priority:** Must / Should / Could. Every story needed for one of the 10 MVP acceptance criteria
   (Proposal Appendix B) is a **Must**.
@@ -23,7 +23,7 @@
 | ID   | Story                                                                                   | Acceptance criteria                                                                                                                                      | Priority | Task     | MVP |
 | ---- | --------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | -------- | --- |
 | US07 | As a player, I want to submit a match result so that it can count towards my ranking.   | I choose the category, players and score. Invalid scores, wrong team sizes and players who do not fit the category are rejected. It is saved as pending. | Must     | RP2      | 2   |
-| US08 | As an opponent, I want to confirm a result so that only true results count.             | Only the other team can confirm. Points are applied once, at confirmation.                                                                               | Must     | RP3      | 2   |
+| US08 | As an opponent, I want to confirm a result so that only true results count.             | Only the other team can confirm. In doubles, both opponents must confirm. Points are applied once, after the last confirmation.                          | Must     | RP3      | 2   |
 | US09 | As an opponent, I want to dispute a wrong result so that it does not affect my ranking. | I must give a reason. The match is frozen, gives no points and appears in the admin's list.                                                              | Must     | RP3      | 2   |
 | US10 | As a player, I want points calculated by fixed rules so that the ranking is fair.       | The result matches every worked example in `ranking-rules.md`. The same input always gives the same output.                                              | Must     | RP4, TS1 | 3   |
 | US11 | As a player, I want my match history so that I can see why my points changed.           | Each confirmed match shows the score, date, points change and points after it.                                                                           | Must     | RP5      | 3   |
@@ -51,13 +51,14 @@
 
 ## Shop
 
-| ID   | Story                                                                              | Acceptance criteria                                                                                                                            | Priority | Task | MVP |
-| ---- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ---- | --- |
-| US23 | As a seller, I want to manage my products so that players can buy them.            | I can add, edit and hide my own products, with category, price and stock. Negative prices or stock are rejected.                               | Must     | SH1  | 6   |
-| US24 | As a player, I want to browse, search and filter products so that I can find gear. | I can search by name and filter by category. Hidden products do not appear.                                                                    | Must     | SH2  | 6   |
-| US25 | As a player, I want a cart and simulated checkout so that I can place an order.    | Totals are calculated on the server. An order above the stock level is rejected. Stock goes down once. The page says no real payment is taken. | Must     | SH3  | 6   |
-| US26 | As a player, I want my order history so that I can see what I ordered.             | I see only my own orders, with items, prices at the time and status.                                                                           | Must     | SH4  | 6   |
-| US27 | As a seller, I want to see and update orders so that buyers know their status.     | I see only orders that contain my products, and I can update their status.                                                                     | Should   | SH4  |     |
+| ID   | Story                                                                                       | Acceptance criteria                                                                                                                                                                         | Priority | Task | MVP |
+| ---- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ---- | --- |
+| US23 | As a seller, I want to manage my products so that players can buy them.                     | I can add, edit and hide my own products, with category, price and stock. Negative prices or stock are rejected.                                                                            | Must     | SH1  | 6   |
+| US24 | As a player, I want to browse, search and filter products so that I can find gear.          | I can search by name and filter by category. Hidden products do not appear.                                                                                                                 | Must     | SH2  | 6   |
+| US25 | As a player, I want a cart and simulated checkout so that I can place an order.             | Totals are calculated on the server. An order above the stock level is rejected. Stock goes down once. The page says no real payment is taken. Products from two sellers become two orders. | Must     | SH3  | 6   |
+| US26 | As a player, I want my order history so that I can see what I ordered.                      | I see only my own orders, with items, prices at the time and status.                                                                                                                        | Must     | SH4  | 6   |
+| US27 | As a seller, I want to see and update orders so that buyers know their status.              | I see only orders that contain my products, and I can update their status.                                                                                                                  | Should   | SH4  |     |
+| US37 | As a seller, I want to see the commission and my payout so that I know what I will receive. | Each order shows the total, RallyRank's commission and my payout, and the two parts add up to the total. The payout is marked as paid when the order is delivered. All of it is simulated.  | Should   | SH4  |     |
 
 ## Talk
 
@@ -96,10 +97,9 @@ The first Backlog marked five tasks as **Should**, but Appendix B cannot pass wi
 
 This matters because the plan cuts Should tasks first when the project is behind.
 
-## To agree with the supervisor
+## Still to agree with the supervisor
 
-1. Are the priorities above right?
-2. The proposal mentions "verified accounts". Is a simple verified flag set by an administrator enough for
+1. The proposal mentions "verified accounts". Is a simple verified flag set by an administrator enough for
    the prototype, or is an email link expected?
-3. Venue managers and sellers register as players, and an administrator then changes their role. Is that
+2. Venue managers and sellers register as players, and an administrator then changes their role. Is that
    acceptable?
