@@ -35,24 +35,22 @@ function AccessTable() {
   }, []);
 
   return (
-    <table className="w-full text-left">
+    <table>
       <thead>
-        <tr className="border-b border-slate-300 text-sm text-slate-600">
-          <th className="py-2 font-medium">Area</th>
-          <th className="py-2 font-medium">Checked by</th>
-          <th className="py-2 font-medium">Your access</th>
+        <tr>
+          <th>Area</th>
+          <th>Checked by</th>
+          <th>Your access</th>
         </tr>
       </thead>
       <tbody>
         {AREAS.map(({ path, label, service }) => {
           const result = path in results ? describe(results[path]) : null;
           return (
-            <tr key={path} className="border-b border-slate-200 last:border-0">
-              <td className="py-2">{label}</td>
-              <td className="py-2">{service}</td>
-              <td className="py-2">
-                {result ? <Badge kind={result.kind}>{result.text}</Badge> : 'Checking...'}
-              </td>
+            <tr key={path}>
+              <td>{label}</td>
+              <td>{service}</td>
+              <td>{result ? <Badge kind={result.kind}>{result.text}</Badge> : 'Checking...'}</td>
             </tr>
           );
         })}
@@ -64,15 +62,15 @@ function AccessTable() {
 export default function Account() {
   const { user } = useAuth();
   return (
-    <div className="space-y-6">
-      <h1 className="text-2xl font-bold">My account</h1>
+    <div className="stack">
+      <h1>My account</h1>
       <Card>
-        <dl className="grid grid-cols-[6rem_1fr] gap-y-2">
-          <dt className="text-slate-600">Name</dt>
+        <dl className="details">
+          <dt className="text-muted">Name</dt>
           <dd>{user.name}</dd>
-          <dt className="text-slate-600">Email</dt>
-          <dd className="break-all">{user.email}</dd>
-          <dt className="text-slate-600">Role</dt>
+          <dt className="text-muted">Email</dt>
+          <dd>{user.email}</dd>
+          <dt className="text-muted">Role</dt>
           <dd>{ROLE_LABELS[user.role]}</dd>
         </dl>
       </Card>

@@ -9,7 +9,7 @@ import { useAuth } from './AuthContext.js';
 export default function RequireRole({ role }) {
   const { user, loading } = useAuth();
   const location = useLocation();
-  if (loading) return <p className="text-slate-600">Loading...</p>;
+  if (loading) return <p className="text-muted">Loading...</p>;
   if (!user) return <Navigate to="/login" replace state={{ from: location.pathname }} />;
   if (role && user.role !== role) {
     return <Alert>Your account does not have access to this page.</Alert>;

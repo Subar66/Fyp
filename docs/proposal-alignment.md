@@ -7,7 +7,7 @@ it in the final report ("Appendix A: Requirements Traceability").
 
 | Proposal says                         | Implemented as                                                 |
 | ------------------------------------- | -------------------------------------------------------------- |
-| React.js + JavaScript web/PWA         | `client/` (Vite + React). Tailwind CSS is used for styling     |
+| React.js + JavaScript web/PWA         | `client/` (Vite + React). Styled with plain CSS                |
 | "Node.js and PHP REST API"            | `server/` (Node/Express) **and** `php-api/` (PHP 8.3)          |
 | JWT, RBAC, validation, ranking engine | Node: auth, rank engine, validation. PHP verifies the same JWT |
 | PostgreSQL                            | `server/src/db/migrations/*.sql`                               |

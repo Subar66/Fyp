@@ -30,9 +30,9 @@ export default function Register() {
   }
 
   return (
-    <Card className="mx-auto max-w-md">
-      <h1 className="mb-4 text-2xl font-bold">Create an account</h1>
-      <form onSubmit={submit} className="space-y-4" noValidate>
+    <Card className="card-form stack-medium">
+      <h1>Create an account</h1>
+      <form onSubmit={submit} className="stack-medium" noValidate>
         {errors.general && <Alert>{errors.general}</Alert>}
         <Field label="Full name" name="name" autoComplete="name" error={errors.name} />
         <Field label="Email" name="email" type="email" autoComplete="email" error={errors.email} />
@@ -51,13 +51,13 @@ export default function Register() {
           autoComplete="new-password"
           error={errors.confirm}
         />
-        <Button type="submit" className="w-full" disabled={busy}>
+        <Button type="submit" wide disabled={busy}>
           {busy ? 'Creating account...' : 'Create account'}
         </Button>
       </form>
-      <p className="mt-4 text-center text-sm">
+      <p className="form-footer text-small">
         Already have an account?{' '}
-        <Link to="/login" className="font-medium text-court underline">
+        <Link to="/login" className="link">
           Log in
         </Link>
       </p>

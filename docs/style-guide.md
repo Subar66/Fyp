@@ -3,8 +3,9 @@
 **Status:** draft for supervisor review. The guide is already used in the client. Run the app and open
 <http://localhost:5173/style-guide> to see every component live.
 
-- Colours are set in `client/src/index.css`.
+- Colours and styles are in `client/src/index.css`. It is plain CSS, with no styling library.
 - Components are in `client/src/components/ui.jsx`. Pages use these, not their own styles.
+- A colour is used by its name, for example `var(--brand-700)`.
 
 ## 1. Navigation map
 

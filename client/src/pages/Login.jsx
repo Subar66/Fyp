@@ -25,9 +25,9 @@ export default function Login() {
   }
 
   return (
-    <Card className="mx-auto max-w-md">
-      <h1 className="mb-4 text-2xl font-bold">Log in</h1>
-      <form onSubmit={submit} className="space-y-4" noValidate>
+    <Card className="card-form stack-medium">
+      <h1>Log in</h1>
+      <form onSubmit={submit} className="stack-medium" noValidate>
         {error && Object.keys(error.fields ?? {}).length === 0 && <Alert>{error.message}</Alert>}
         <Field
           label="Email"
@@ -43,13 +43,13 @@ export default function Login() {
           autoComplete="current-password"
           error={error?.fields?.password}
         />
-        <Button type="submit" className="w-full" disabled={busy}>
+        <Button type="submit" wide disabled={busy}>
           {busy ? 'Logging in...' : 'Log in'}
         </Button>
       </form>
-      <p className="mt-4 text-center text-sm">
+      <p className="form-footer text-small">
         New here?{' '}
-        <Link to="/register" className="font-medium text-court underline">
+        <Link to="/register" className="link">
           Create an account
         </Link>
       </p>

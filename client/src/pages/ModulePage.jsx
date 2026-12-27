@@ -15,10 +15,10 @@ const INFO = {
 export default function ModulePage({ module }) {
   const [title, plan] = INFO[module];
   return (
-    <Card>
-      <h1 className="text-2xl font-bold">{title}</h1>
-      <p className="mt-2">Not built yet.</p>
-      <p className="mt-1 text-sm text-slate-600">{plan}</p>
+    <Card className="stack-tight">
+      <h1>{title}</h1>
+      <p>Not built yet.</p>
+      <p className="text-small text-muted">{plan}</p>
     </Card>
   );
 }

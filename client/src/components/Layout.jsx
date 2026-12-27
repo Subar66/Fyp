@@ -18,9 +18,6 @@ const BY_ROLE = {
   admin: [{ to: '/admin', label: 'Admin' }],
 };
 
-const linkClass = ({ isActive }) =>
-  `flex min-h-11 items-center rounded px-3 hover:bg-white/10 ${isActive ? 'bg-white/20 font-semibold' : ''}`;
-
 export default function Layout() {
   const { user, loading, logout } = useAuth();
   const navigate = useNavigate();
@@ -37,54 +34,48 @@ export default function Layout() {
   }
 
   return (
-    <div className="flex min-h-screen flex-col">
-      <header className="bg-court text-white">
-        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 px-4 py-2">
-          <NavLink to="/" className="flex min-h-11 items-center text-xl font-bold">
+    <div className="page">
+      <header className="site-header">
+        <div className="header-bar">
+          <NavLink to="/" className="logo">
             RallyRank
           </NavLink>
-          <div className="flex text-sm md:order-last">
+          <div className="account-nav">
             {user && (
               <>
-                <NavLink to="/account" className={linkClass}>
+                <NavLink to="/account" className="nav-link">
                   {user.name}
                 </NavLink>
-                <button
-                  type="button"
-                  onClick={handleLogout}
-                  className="min-h-11 cursor-pointer rounded px-3 hover:bg-white/10"
-                >
+                <button type="button" onClick={handleLogout} className="nav-link">
                   Log out
                 </button>
               </>
             )}
             {!user && !loading && (
               <>
-                <NavLink to="/login" className={linkClass}>
+                <NavLink to="/login" className="nav-link">
                   Log in
                 </NavLink>
-                <NavLink to="/register" className={linkClass}>
+                <NavLink to="/register" className="nav-link">
                   Sign up
                 </NavLink>
               </>
             )}
           </div>
-          <nav aria-label="Main" className="flex w-full flex-wrap text-sm md:w-auto">
+          <nav aria-label="Main" className="main-nav">
             {[...EVERYONE, ...(BY_ROLE[user?.role] ?? [])].map((m) => (
-              <NavLink key={m.to} to={m.to} className={linkClass}>
+              <NavLink key={m.to} to={m.to} className="nav-link">
                 {m.label}
               </NavLink>
             ))}
           </nav>
         </div>
       </header>
-      <main className="mx-auto w-full max-w-5xl flex-1 space-y-6 px-4 py-8">
+      <main className="content stack">
         {error && <Alert>{error}</Alert>}
         <Outlet />
       </main>
-      <footer className="border-t border-slate-300 py-4 text-center text-sm text-slate-600">
-        RallyRank prototype - final-year project
-      </footer>
+      <footer className="site-footer">RallyRank prototype - final-year project</footer>
     </div>
   );
 }

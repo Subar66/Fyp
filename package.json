@@ -19,7 +19,7 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "db:up": "docker compose up -d --build",
+    "db:up": "docker compose up -d --build --wait",
     "db:down": "docker compose down",
     "db:migrate": "npm run migrate -w server",
     "db:seed": "npm run seed -w server",
