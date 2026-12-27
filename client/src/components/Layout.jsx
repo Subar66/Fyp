@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { NavLink, Outlet, useNavigate } from 'react-router-dom';
 import { useAuth } from '../auth/AuthContext.js';
+import Logo from './Logo.jsx';
 import { Alert } from './ui.jsx';
 
 const EVERYONE = [
@@ -38,6 +39,7 @@ export default function Layout() {
       <header className="site-header">
         <div className="header-bar">
           <NavLink to="/" className="logo">
+            <Logo />
             RallyRank
           </NavLink>
           <div className="account-nav">

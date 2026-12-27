@@ -1,43 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640"><rect id="Background" x="0" y="0" width="1000" height="640" rx="0" fill="#f8fafc"/>
-<text x="40" y="60" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="700" fill="#1e293b" text-anchor="start">RallyRank styles</text>
-<text x="40" y="104" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#1e293b" text-anchor="start">Colours</text>
-<rect x="40" y="122" width="168" height="64" rx="4" fill="#1e3a8a" stroke="#cbd5e1" stroke-width="1"/>
-<text x="40" y="208" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="start">court</text>
-<text x="40" y="229" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">#1e3a8a</text>
-<text x="40" y="249" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">Header and links</text>
-<rect x="224" y="122" width="168" height="64" rx="4" fill="#15803d" stroke="#cbd5e1" stroke-width="1"/>
-<text x="224" y="208" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="start">brand-700</text>
-<text x="224" y="229" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">#15803d</text>
-<text x="224" y="249" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">Main button</text>
-<rect x="408" y="122" width="168" height="64" rx="4" fill="#b91c1c" stroke="#cbd5e1" stroke-width="1"/>
-<text x="408" y="208" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="start">red-700</text>
-<text x="408" y="229" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">#b91c1c</text>
-<text x="408" y="249" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">Errors</text>
-<rect x="592" y="122" width="168" height="64" rx="4" fill="#1e293b" stroke="#cbd5e1" stroke-width="1"/>
-<text x="592" y="208" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="start">slate-800</text>
-<text x="592" y="229" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">#1e293b</text>
-<text x="592" y="249" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">Text</text>
-<rect x="776" y="122" width="168" height="64" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-<text x="776" y="208" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="start">slate-50</text>
-<text x="776" y="229" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">#f8fafc</text>
-<text x="776" y="249" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">Background</text>
-<text x="40" y="300" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#1e293b" text-anchor="start">Text (Inter)</text>
-<text x="40" y="340" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="700" fill="#1e293b" text-anchor="start">Page title, 24 bold</text>
-<text x="40" y="374" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#1e293b" text-anchor="start">Section title, 18 semibold</text>
-<text x="40" y="404" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">Body text, 16 regular</text>
-<text x="40" y="430" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">Small text and hints, 14 regular</text>
-<text x="40" y="484" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#1e293b" text-anchor="start">Buttons and status</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640"><rect id="Background" x="0" y="0" width="1000" height="640" rx="0" fill="#fafaf9"/>
+<text x="40" y="60" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="700" fill="#292524" text-anchor="start">RallyRank styles</text>
+<text x="40" y="104" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#292524" text-anchor="start">Colours</text>
+<rect x="40" y="122" width="168" height="64" rx="4" fill="#c2410c" stroke="#d6d3d1" stroke-width="1"/>
+<text x="40" y="208" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#292524" text-anchor="start">orange-700</text>
+<text x="40" y="229" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#57534e" text-anchor="start">#c2410c</text>
+<text x="40" y="249" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#57534e" text-anchor="start">Main button, links</text>
+<rect x="224" y="122" width="168" height="64" rx="4" fill="#292524" stroke="#d6d3d1" stroke-width="1"/>
+<text x="224" y="208" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#292524" text-anchor="start">stone-800</text>
+<text x="224" y="229" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#57534e" text-anchor="start">#292524</text>
+<text x="224" y="249" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#57534e" text-anchor="start">Text</text>
+<rect x="408" y="122" width="168" height="64" rx="4" fill="#fafaf9" stroke="#d6d3d1" stroke-width="1"/>
+<text x="408" y="208" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#292524" text-anchor="start">stone-50</text>
+<text x="408" y="229" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#57534e" text-anchor="start">#fafaf9</text>
+<text x="408" y="249" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#57534e" text-anchor="start">Background</text>
+<rect x="592" y="122" width="168" height="64" rx="4" fill="#15803d" stroke="#d6d3d1" stroke-width="1"/>
+<text x="592" y="208" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#292524" text-anchor="start">green-700</text>
+<text x="592" y="229" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#57534e" text-anchor="start">#15803d</text>
+<text x="592" y="249" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#57534e" text-anchor="start">Success</text>
+<rect x="776" y="122" width="168" height="64" rx="4" fill="#b91c1c" stroke="#d6d3d1" stroke-width="1"/>
+<text x="776" y="208" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#292524" text-anchor="start">red-700</text>
+<text x="776" y="229" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#57534e" text-anchor="start">#b91c1c</text>
+<text x="776" y="249" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#57534e" text-anchor="start">Errors</text>
+<text x="40" y="300" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#292524" text-anchor="start">Text (Inter)</text>
+<text x="40" y="340" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="700" fill="#292524" text-anchor="start">Page title, 24 bold</text>
+<text x="40" y="374" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#292524" text-anchor="start">Section title, 18 semibold</text>
+<text x="40" y="404" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#292524" text-anchor="start">Body text, 16 regular</text>
+<text x="40" y="430" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#57534e" text-anchor="start">Small text and hints, 14 regular</text>
+<text x="40" y="484" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#292524" text-anchor="start">Buttons and status</text>
 <g id="Button Main action">
-<rect x="40" y="504" width="148" height="44" rx="4" fill="#15803d"/>
+<rect x="40" y="504" width="148" height="44" rx="4" fill="#c2410c"/>
 <text x="114.0" y="532" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle">Main action</text>
 </g>
 <g id="Button Cancel">
-<rect x="204" y="504" width="148" height="44" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
-<text x="278.0" y="532" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="middle">Cancel</text>
+<rect x="204" y="504" width="148" height="44" rx="4" fill="#ffffff" stroke="#a8a29e" stroke-width="1"/>
+<text x="278.0" y="532" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#292524" text-anchor="middle">Cancel</text>
 </g>
 <g id="Button Dispute">
-<rect x="368" y="504" width="148" height="44" rx="4" fill="#b91c1c"/>
-<text x="442.0" y="532" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle">Dispute</text>
+<rect x="368" y="504" width="148" height="44" rx="4" fill="#ffffff" stroke="#b91c1c" stroke-width="1"/>
+<text x="442.0" y="532" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#b91c1c" text-anchor="middle">Dispute</text>
 </g>
 <g id="Badge Confirmed">
 <rect x="40.0" y="572" width="88.56" height="24" rx="4" fill="#dcfce7"/>
@@ -52,6 +52,6 @@
 <text x="265.79999999999995" y="589" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#991b1b" text-anchor="middle">Disputed</text>
 </g>
 <g id="Badge Voided">
-<rect x="318.15999999999997" y="572" width="65.04" height="24" rx="4" fill="#e2e8f0"/>
-<text x="350.68" y="589" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#1e293b" text-anchor="middle">Voided</text>
+<rect x="318.15999999999997" y="572" width="65.04" height="24" rx="4" fill="#e7e5e4"/>
+<text x="350.68" y="589" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#292524" text-anchor="middle">Voided</text>
 </g></svg>

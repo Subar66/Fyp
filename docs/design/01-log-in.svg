@@ -1,18 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844"><rect id="Background" x="0" y="0" width="390" height="844" rx="0" fill="#f8fafc"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844"><rect id="Background" x="0" y="0" width="390" height="844" rx="0" fill="#fafaf9"/>
 <g id="Header">
-<rect x="0" y="0" width="390" height="60" rx="0" fill="#1e3a8a"/>
-<text x="16" y="37" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="start">RallyRank</text>
+<rect x="0" y="0" width="390" height="60" rx="0" fill="#ffffff"/>
+<line x1="0" y1="60" x2="390" y2="60" stroke="#d6d3d1" stroke-width="1"/>
+<g id="Logo" transform="translate(12 14) scale(.5)"><path fill="#292524" d="M3 29h15l9 15 12-20h15L34 58H20z"/><circle cx="51" cy="12" r="8.5" fill="#ea580c"/></g>
+<text x="52" y="37" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="800" font-style="italic" fill="#292524" text-anchor="start">RallyRank</text>
 </g>
-<text x="16" y="108" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="700" fill="#1e293b" text-anchor="start">Log in</text>
+<text x="16" y="108" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="700" fill="#292524" text-anchor="start">Log in</text>
 <g id="Field Email">
-<text x="16" y="146" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#1e293b" text-anchor="start">Email</text>
-<rect x="16" y="154" width="358" height="44" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
-<text x="28" y="182" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">name@example.com</text>
+<text x="16" y="146" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#292524" text-anchor="start">Email</text>
+<rect x="16" y="154" width="358" height="44" rx="4" fill="#ffffff" stroke="#78716c" stroke-width="1"/>
+<text x="28" y="182" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#292524" text-anchor="start">name@example.com</text>
 </g>
 <g id="Field Password">
-<text x="16" y="228" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#1e293b" text-anchor="start">Password</text>
-<rect x="16" y="236" width="358" height="44" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
-<text x="28" y="264" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">••••••••</text>
+<text x="16" y="228" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#292524" text-anchor="start">Password</text>
+<rect x="16" y="236" width="358" height="44" rx="4" fill="#ffffff" stroke="#78716c" stroke-width="1"/>
+<text x="28" y="264" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#292524" text-anchor="start">••••••••</text>
 </g>
 <g id="Message">
 <rect x="16" y="296" width="358" height="44" rx="0" fill="#fef2f2"/>
@@ -20,7 +22,7 @@
 <text x="34" y="323" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#991b1b" text-anchor="start">Email or password is incorrect.</text>
 </g>
 <g id="Button Log in">
-<rect x="16" y="356" width="358" height="44" rx="4" fill="#15803d"/>
+<rect x="16" y="356" width="358" height="44" rx="4" fill="#c2410c"/>
 <text x="195.0" y="384" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle">Log in</text>
 </g>
-<text x="195" y="428" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#1e3a8a" text-anchor="middle">New here? Create an account</text></svg>
+<text x="195" y="428" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#c2410c" text-anchor="middle">New here? Create an account</text></svg>

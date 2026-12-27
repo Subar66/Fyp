@@ -1,61 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800"><rect id="Background" x="0" y="0" width="1280" height="800" rx="0" fill="#f8fafc"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800"><rect id="Background" x="0" y="0" width="1280" height="800" rx="0" fill="#fafaf9"/>
 <g id="Header">
-<rect x="0" y="0" width="1280" height="60" rx="0" fill="#1e3a8a"/>
-<text x="128" y="37" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="start">RallyRank Admin</text>
-<rect x="424" y="8" width="92" height="44" rx="4" fill="#4b61a1"/>
-<text x="470" y="36" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Overview</text>
-<text x="570" y="36" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">Users</text>
-<text x="670" y="36" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">Disputes</text>
-<text x="770" y="36" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">Reports</text>
-<text x="870" y="36" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">Manage</text>
+<rect x="0" y="0" width="1280" height="60" rx="0" fill="#ffffff"/>
+<line x1="0" y1="60" x2="1280" y2="60" stroke="#d6d3d1" stroke-width="1"/>
+<g id="Logo" transform="translate(124 14) scale(.5)"><path fill="#292524" d="M3 29h15l9 15 12-20h15L34 58H20z"/><circle cx="51" cy="12" r="8.5" fill="#ea580c"/></g>
+<text x="164" y="37" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="800" font-style="italic" fill="#292524" text-anchor="start">RallyRank Admin</text>
+<rect x="424" y="8" width="92" height="44" rx="4" fill="#fff7ed"/>
+<text x="470" y="36" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#c2410c" text-anchor="middle">Overview</text>
+<text x="570" y="36" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#292524" text-anchor="middle">Users</text>
+<text x="670" y="36" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#292524" text-anchor="middle">Disputes</text>
+<text x="770" y="36" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#292524" text-anchor="middle">Reports</text>
+<text x="870" y="36" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#292524" text-anchor="middle">Manage</text>
 </g>
-<text x="128" y="116" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="700" fill="#1e293b" text-anchor="start">Overview</text>
-<text x="128" y="160" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#1e293b" text-anchor="start">Needs action</text>
+<text x="128" y="116" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="700" fill="#292524" text-anchor="start">Overview</text>
+<text x="128" y="160" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#292524" text-anchor="start">Needs action</text>
 <g id="Open disputes">
-<rect x="128" y="180" width="332" height="112" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-<text x="148" y="232" font-family="Inter, system-ui, sans-serif" font-size="36" font-weight="700" fill="#1e293b" text-anchor="start">2</text>
-<text x="148" y="266" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#475569" text-anchor="start">Open disputes</text>
-<rect x="358" y="214" width="82" height="44" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
-<text x="399" y="241" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="middle">Review</text>
+<rect x="128" y="180" width="332" height="112" rx="4" fill="#ffffff" stroke="#d6d3d1" stroke-width="1"/>
+<text x="148" y="232" font-family="Inter, system-ui, sans-serif" font-size="36" font-weight="700" fill="#292524" text-anchor="start">2</text>
+<text x="148" y="266" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#57534e" text-anchor="start">Open disputes</text>
+<rect x="358" y="214" width="82" height="44" rx="4" fill="#ffffff" stroke="#a8a29e" stroke-width="1"/>
+<text x="399" y="241" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#292524" text-anchor="middle">Review</text>
 </g>
 <g id="Flagged matches">
-<rect x="474" y="180" width="332" height="112" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-<text x="494" y="232" font-family="Inter, system-ui, sans-serif" font-size="36" font-weight="700" fill="#1e293b" text-anchor="start">1</text>
-<text x="494" y="266" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#475569" text-anchor="start">Flagged matches</text>
-<rect x="704" y="214" width="82" height="44" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
-<text x="745" y="241" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="middle">Review</text>
+<rect x="474" y="180" width="332" height="112" rx="4" fill="#ffffff" stroke="#d6d3d1" stroke-width="1"/>
+<text x="494" y="232" font-family="Inter, system-ui, sans-serif" font-size="36" font-weight="700" fill="#292524" text-anchor="start">1</text>
+<text x="494" y="266" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#57534e" text-anchor="start">Flagged matches</text>
+<rect x="704" y="214" width="82" height="44" rx="4" fill="#ffffff" stroke="#a8a29e" stroke-width="1"/>
+<text x="745" y="241" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#292524" text-anchor="middle">Review</text>
 </g>
 <g id="Open reports">
-<rect x="820" y="180" width="332" height="112" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-<text x="840" y="232" font-family="Inter, system-ui, sans-serif" font-size="36" font-weight="700" fill="#1e293b" text-anchor="start">3</text>
-<text x="840" y="266" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#475569" text-anchor="start">Open reports</text>
-<rect x="1050" y="214" width="82" height="44" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
-<text x="1091" y="241" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="middle">Review</text>
+<rect x="820" y="180" width="332" height="112" rx="4" fill="#ffffff" stroke="#d6d3d1" stroke-width="1"/>
+<text x="840" y="232" font-family="Inter, system-ui, sans-serif" font-size="36" font-weight="700" fill="#292524" text-anchor="start">3</text>
+<text x="840" y="266" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#57534e" text-anchor="start">Open reports</text>
+<rect x="1050" y="214" width="82" height="44" rx="4" fill="#ffffff" stroke="#a8a29e" stroke-width="1"/>
+<text x="1091" y="241" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#292524" text-anchor="middle">Review</text>
 </g>
-<text x="128" y="340" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#1e293b" text-anchor="start">Totals</text>
+<text x="128" y="340" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#292524" text-anchor="start">Totals</text>
 <g id="Totals">
-<rect x="128" y="360" width="1024" height="344" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-<text x="148" y="383" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#475569" text-anchor="start">Item</text>
-<text x="1132" y="383" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#475569" text-anchor="end">Count</text>
-<line x1="128" y1="396" x2="1152" y2="396" stroke="#cbd5e1" stroke-width="1"/>
-<text x="148" y="424" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">Users</text>
-<text x="1132" y="424" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="end">48</text>
-<line x1="128" y1="440" x2="1152" y2="440" stroke="#cbd5e1" stroke-width="1"/>
-<text x="148" y="468" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">Matches</text>
-<text x="1132" y="468" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="end">120</text>
-<line x1="128" y1="484" x2="1152" y2="484" stroke="#cbd5e1" stroke-width="1"/>
-<text x="148" y="512" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">Confirmed matches</text>
-<text x="1132" y="512" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="end">104</text>
-<line x1="128" y1="528" x2="1152" y2="528" stroke="#cbd5e1" stroke-width="1"/>
-<text x="148" y="556" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">Bookings</text>
-<text x="1132" y="556" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="end">36</text>
-<line x1="128" y1="572" x2="1152" y2="572" stroke="#cbd5e1" stroke-width="1"/>
-<text x="148" y="600" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">Orders</text>
-<text x="1132" y="600" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="end">15</text>
-<line x1="128" y1="616" x2="1152" y2="616" stroke="#cbd5e1" stroke-width="1"/>
-<text x="148" y="644" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">Active communities</text>
-<text x="1132" y="644" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="end">5</text>
-<line x1="128" y1="660" x2="1152" y2="660" stroke="#cbd5e1" stroke-width="1"/>
-<text x="148" y="688" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">Disputes</text>
-<text x="1132" y="688" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="end">6</text>
+<rect x="128" y="360" width="1024" height="344" rx="4" fill="#ffffff" stroke="#d6d3d1" stroke-width="1"/>
+<text x="148" y="383" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#57534e" text-anchor="start">Item</text>
+<text x="1132" y="383" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#57534e" text-anchor="end">Count</text>
+<line x1="128" y1="396" x2="1152" y2="396" stroke="#d6d3d1" stroke-width="1"/>
+<text x="148" y="424" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#292524" text-anchor="start">Users</text>
+<text x="1132" y="424" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#292524" text-anchor="end">48</text>
+<line x1="128" y1="440" x2="1152" y2="440" stroke="#d6d3d1" stroke-width="1"/>
+<text x="148" y="468" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#292524" text-anchor="start">Matches</text>
+<text x="1132" y="468" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#292524" text-anchor="end">120</text>
+<line x1="128" y1="484" x2="1152" y2="484" stroke="#d6d3d1" stroke-width="1"/>
+<text x="148" y="512" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#292524" text-anchor="start">Confirmed matches</text>
+<text x="1132" y="512" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#292524" text-anchor="end">104</text>
+<line x1="128" y1="528" x2="1152" y2="528" stroke="#d6d3d1" stroke-width="1"/>
+<text x="148" y="556" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#292524" text-anchor="start">Bookings</text>
+<text x="1132" y="556" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#292524" text-anchor="end">36</text>
+<line x1="128" y1="572" x2="1152" y2="572" stroke="#d6d3d1" stroke-width="1"/>
+<text x="148" y="600" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#292524" text-anchor="start">Orders</text>
+<text x="1132" y="600" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#292524" text-anchor="end">15</text>
+<line x1="128" y1="616" x2="1152" y2="616" stroke="#d6d3d1" stroke-width="1"/>
+<text x="148" y="644" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#292524" text-anchor="start">Active communities</text>
+<text x="1132" y="644" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#292524" text-anchor="end">5</text>
+<line x1="128" y1="660" x2="1152" y2="660" stroke="#d6d3d1" stroke-width="1"/>
+<text x="148" y="688" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#292524" text-anchor="start">Disputes</text>
+<text x="1132" y="688" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#292524" text-anchor="end">6</text>
 </g></svg>

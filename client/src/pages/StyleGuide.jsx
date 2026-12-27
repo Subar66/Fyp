@@ -1,11 +1,12 @@
 import { Alert, Badge, Button, Card, Field } from '../components/ui.jsx';
 
 const COLOURS = [
-  ['court', '#1e3a8a', 'Header and links'],
-  ['brand-700', '#15803d', 'Main button, success'],
+  ['orange-700', '#c2410c', 'Main button and links'],
+  ['orange-600', '#ea580c', 'Logo only'],
+  ['stone-800', '#292524', 'Text'],
+  ['stone-50', '#fafaf9', 'Page background'],
+  ['green-700', '#15803d', 'Success'],
   ['red-700', '#b91c1c', 'Errors, destructive actions'],
-  ['slate-800', '#1e293b', 'Text'],
-  ['slate-50', '#f8fafc', 'Page background'],
 ];
 
 /** Live version of docs/style-guide.md, built from the real components. */

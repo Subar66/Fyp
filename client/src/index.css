@@ -3,33 +3,34 @@
 
 /* ---------- 1. Colours ---------- */
 :root {
-  --court: #1e3a8a;
+  /* Main colour: buttons and links use 700. The brighter 600 is only for the logo. */
+  --orange-50: #fff7ed;
+  --orange-600: #ea580c;
+  --orange-700: #c2410c;
+  --orange-800: #9a3412;
 
-  --brand-50: #f0fdf4;
-  --brand-100: #dcfce7;
-  --brand-700: #15803d;
-  --brand-800: #166534;
+  /* Warm greys: text, lines and backgrounds. */
+  --stone-50: #fafaf9;
+  --stone-100: #f5f5f4;
+  --stone-200: #e7e5e4;
+  --stone-300: #d6d3d1;
+  --stone-400: #a8a29e;
+  --stone-500: #78716c;
+  --stone-600: #57534e;
+  --stone-800: #292524;
 
-  --slate-50: #f8fafc;
-  --slate-100: #f1f5f9;
-  --slate-200: #e2e8f0;
-  --slate-300: #cbd5e1;
-  --slate-400: #94a3b8;
-  --slate-500: #64748b;
-  --slate-600: #475569;
-  --slate-800: #1e293b;
-
+  /* Status colours. */
+  --green-50: #f0fdf4;
+  --green-100: #dcfce7;
+  --green-700: #15803d;
+  --green-800: #166534;
+  --amber-100: #fef3c7;
+  --amber-700: #b45309;
+  --amber-900: #78350f;
   --red-50: #fef2f2;
   --red-100: #fee2e2;
   --red-700: #b91c1c;
   --red-800: #991b1b;
-
-  --amber-100: #fef3c7;
-  --amber-500: #f59e0b;
-  --amber-700: #b45309;
-  --amber-900: #78350f;
-
-  --blue-50: #eff6ff;
 }
 
 /* ---------- 2. Base: remove the browser's own spacing and styles ---------- */
@@ -40,8 +41,8 @@
 }
 
 body {
-  background: var(--slate-50);
-  color: var(--slate-800);
+  background: var(--stone-50);
+  color: var(--stone-800);
   font-family: system-ui, sans-serif;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
@@ -94,18 +95,18 @@ td {
 }
 
 th {
-  color: var(--slate-600);
+  color: var(--stone-600);
   font-size: 14px;
   font-weight: 500;
   line-height: 20px;
 }
 
 tr {
-  border-bottom: 1px solid var(--slate-200);
+  border-bottom: 1px solid var(--stone-200);
 }
 
 thead tr {
-  border-bottom-color: var(--slate-300);
+  border-bottom-color: var(--stone-300);
 }
 
 tbody tr:last-child {
@@ -113,7 +114,7 @@ tbody tr:last-child {
 }
 
 :focus-visible {
-  outline: 3px solid var(--amber-500);
+  outline: 3px solid var(--stone-800);
   outline-offset: 2px;
 }
 
@@ -125,8 +126,8 @@ tbody tr:last-child {
 }
 
 .site-header {
-  background: var(--court);
-  color: white;
+  border-bottom: 1px solid var(--stone-300);
+  background: white;
 }
 
 .header-bar {
@@ -143,10 +144,17 @@ tbody tr:last-child {
 .logo {
   display: flex;
   align-items: center;
+  gap: 8px;
   min-height: 44px;
   font-size: 20px;
-  font-weight: 700;
+  font-style: italic;
+  font-weight: 800;
   line-height: 28px;
+}
+
+.logo-mark {
+  width: 32px;
+  height: 32px;
 }
 
 /* Phone first: the main menu takes its own row. */
@@ -172,12 +180,13 @@ tbody tr:last-child {
 }
 
 .nav-link:hover {
-  background: rgb(255 255 255 / 10%);
+  background: var(--stone-100);
 }
 
 /* React Router adds "active" to the link of the page that is open. */
 .nav-link.active {
-  background: rgb(255 255 255 / 20%);
+  background: var(--orange-50);
+  color: var(--orange-700);
   font-weight: 600;
 }
 
@@ -191,8 +200,8 @@ tbody tr:last-child {
 
 .site-footer {
   padding: 16px 0;
-  border-top: 1px solid var(--slate-300);
-  color: var(--slate-600);
+  border-top: 1px solid var(--stone-300);
+  color: var(--stone-600);
   font-size: 14px;
   line-height: 20px;
   text-align: center;
@@ -245,7 +254,7 @@ tbody tr:last-child {
 }
 
 .text-muted {
-  color: var(--slate-600);
+  color: var(--stone-600);
 }
 
 .text-error {
@@ -257,7 +266,7 @@ tbody tr:last-child {
 }
 
 .link {
-  color: var(--court);
+  color: var(--orange-700);
   font-weight: 500;
   text-decoration: underline;
 }
@@ -280,30 +289,32 @@ tbody tr:last-child {
 }
 
 .button-primary {
-  background: var(--brand-700);
+  background: var(--orange-700);
   color: white;
 }
 
 .button-primary:hover {
-  background: var(--brand-800);
+  background: var(--orange-800);
 }
 
 .button-secondary {
-  border: 1px solid var(--slate-400);
+  border: 1px solid var(--stone-400);
   background: white;
 }
 
 .button-secondary:hover {
-  background: var(--slate-100);
+  background: var(--stone-100);
 }
 
+/* An outline, because solid red is too close to the orange main button. */
 .button-danger {
-  background: var(--red-700);
-  color: white;
+  border: 1px solid var(--red-700);
+  background: white;
+  color: var(--red-700);
 }
 
 .button-danger:hover {
-  background: var(--red-800);
+  background: var(--red-50);
 }
 
 .field-label {
@@ -318,7 +329,7 @@ tbody tr:last-child {
   width: 100%;
   min-height: 44px;
   padding: 8px 12px;
-  border: 1px solid var(--slate-500);
+  border: 1px solid var(--stone-500);
   border-radius: 4px;
   background: white;
 }
@@ -337,7 +348,7 @@ tbody tr:last-child {
 
 .card {
   padding: 20px;
-  border: 1px solid var(--slate-300);
+  border: 1px solid var(--stone-300);
   border-radius: 4px;
   background: white;
 }
@@ -368,15 +379,14 @@ tbody tr:last-child {
 }
 
 .alert-success {
-  border-color: var(--brand-700);
-  background: var(--brand-50);
-  color: var(--brand-800);
+  border-color: var(--green-700);
+  background: var(--green-50);
+  color: var(--green-800);
 }
 
 .alert-info {
-  border-color: var(--court);
-  background: var(--blue-50);
-  color: var(--court);
+  border-color: var(--stone-600);
+  background: var(--stone-100);
 }
 
 .badge {
@@ -389,12 +399,12 @@ tbody tr:last-child {
 }
 
 .badge-neutral {
-  background: var(--slate-200);
+  background: var(--stone-200);
 }
 
 .badge-success {
-  background: var(--brand-100);
-  color: var(--brand-800);
+  background: var(--green-100);
+  color: var(--green-800);
 }
 
 .badge-warning {
@@ -434,7 +444,7 @@ tbody tr:last-child {
   flex-shrink: 0;
   width: 44px;
   height: 44px;
-  border: 1px solid var(--slate-300);
+  border: 1px solid var(--stone-300);
   border-radius: 4px;
 }
 
