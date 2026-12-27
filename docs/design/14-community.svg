@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844"><rect id="Background" x="0" y="0" width="390" height="844" rx="0" fill="#f8fafc"/>
+<g id="Header">
+<rect x="0" y="0" width="390" height="60" rx="0" fill="#1e3a8a"/>
+<text x="16" y="37" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="start">&lt; Community A</text>
+<text x="374" y="36" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#ffffff" text-anchor="end">Leave</text>
+</g>
+<g id="Tab bar">
+<rect x="0" y="784" width="390" height="60" rx="0" fill="#ffffff"/>
+<line x1="0" y1="784" x2="390" y2="784" stroke="#cbd5e1" stroke-width="1"/>
+<text x="39" y="819" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">Rank</text>
+<text x="117" y="819" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">Play</text>
+<text x="195" y="819" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">Book</text>
+<text x="273" y="819" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">Shop</text>
+<rect x="320" y="792" width="62" height="44" rx="4" fill="#eff6ff"/>
+<text x="351" y="819" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#1e3a8a" text-anchor="middle">Talk</text>
+</g>
+<g id="Field Write a post">
+<text x="16" y="98" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#1e293b" text-anchor="start">Write a post</text>
+<rect x="16" y="106" width="358" height="44" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+<text x="28" y="134" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">Anyone free on Saturday?</text>
+</g>
+<g id="Button Post">
+<rect x="16" y="166" width="358" height="44" rx="4" fill="#15803d"/>
+<text x="195.0" y="194" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle">Post</text>
+</g>
+<g id="Post by Player B">
+<rect x="16" y="230" width="358" height="148" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="32" y="262" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="start">Player B</text>
+<text x="32" y="282" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">2 hours ago</text>
+<text x="358" y="262" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#1e3a8a" text-anchor="end">Report</text>
+<text x="32" y="312" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">Good games this morning.</text>
+<line x1="16" y1="332" x2="374" y2="332" stroke="#cbd5e1" stroke-width="1"/>
+<text x="32" y="361" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#1e3a8a" text-anchor="start">Like (4)</text>
+<text x="358" y="361" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#1e3a8a" text-anchor="end">Comments (2)</text>
+</g>
+<g id="Post by Player C">
+<rect x="16" y="390" width="358" height="148" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="32" y="422" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="start">Player C</text>
+<text x="32" y="442" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">Yesterday</text>
+<text x="358" y="422" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#1e3a8a" text-anchor="end">Report</text>
+<text x="32" y="472" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">New courts are open.</text>
+<line x1="16" y1="492" x2="374" y2="492" stroke="#cbd5e1" stroke-width="1"/>
+<text x="32" y="521" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#1e3a8a" text-anchor="start">Like (7)</text>
+<text x="358" y="521" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#1e3a8a" text-anchor="end">Comments (0)</text>
+</g></svg>

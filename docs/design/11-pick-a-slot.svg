@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844"><rect id="Background" x="0" y="0" width="390" height="844" rx="0" fill="#f8fafc"/>
+<g id="Header">
+<rect x="0" y="0" width="390" height="60" rx="0" fill="#1e3a8a"/>
+<text x="16" y="37" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="start">&lt; Venue A</text>
+</g>
+<g id="Tab bar">
+<rect x="0" y="784" width="390" height="60" rx="0" fill="#ffffff"/>
+<line x1="0" y1="784" x2="390" y2="784" stroke="#cbd5e1" stroke-width="1"/>
+<text x="39" y="819" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">Rank</text>
+<text x="117" y="819" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">Play</text>
+<rect x="164" y="792" width="62" height="44" rx="4" fill="#eff6ff"/>
+<text x="195" y="819" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#1e3a8a" text-anchor="middle">Book</text>
+<text x="273" y="819" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">Shop</text>
+<text x="351" y="819" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">Talk</text>
+</g>
+<g id="Filter">
+<rect x="16" y="84" width="65.2" height="44" rx="4" fill="#1e3a8a"/>
+<text x="48.6" y="111" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Fri 8</text>
+<rect x="89.2" y="84" width="65.2" height="44" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="121.80000000000001" y="111" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#1e293b" text-anchor="middle">Sat 9</text>
+<rect x="162.4" y="84" width="73.04" height="44" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="198.92000000000002" y="111" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#1e293b" text-anchor="middle">Sun 10</text>
+<rect x="243.44" y="84" width="73.04" height="44" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="279.96" y="111" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#1e293b" text-anchor="middle">Mon 11</text>
+</g>
+<text x="16" y="162" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#1e293b" text-anchor="start">Court 1</text>
+<g id="Slot Court 1 07:00 - 08:00">
+<rect x="16" y="174" width="358" height="48" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="32" y="204" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="start">07:00 - 08:00</text>
+<text x="358" y="204" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="end">Rs 500</text>
+</g>
+<g id="Slot Court 1 08:00 - 09:00">
+<rect x="16" y="230" width="358" height="48" rx="4" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="32" y="260" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#475569" text-anchor="start">08:00 - 09:00</text>
+<text x="358" y="260" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#475569" text-anchor="end">Booked</text>
+</g>
+<g id="Slot Court 1 17:00 - 18:00">
+<rect x="16" y="286" width="358" height="48" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="32" y="316" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">17:00 - 18:00</text>
+<text x="358" y="316" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="end">Rs 500</text>
+</g>
+<text x="16" y="372" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#1e293b" text-anchor="start">Court 2</text>
+<g id="Slot Court 2 07:00 - 08:00">
+<rect x="16" y="384" width="358" height="48" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="32" y="414" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">07:00 - 08:00</text>
+<text x="358" y="414" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="end">Rs 500</text>
+</g>
+<g id="Slot Court 2 08:00 - 09:00">
+<rect x="16" y="440" width="358" height="48" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="32" y="470" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">08:00 - 09:00</text>
+<text x="358" y="470" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="end">Rs 500</text>
+</g>
+<g id="Button Book Court 1, 07:00">
+<rect x="16" y="512" width="358" height="44" rx="4" fill="#15803d"/>
+<text x="195.0" y="540" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle">Book Court 1, 07:00</text>
+</g></svg>

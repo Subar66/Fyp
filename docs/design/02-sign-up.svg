@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844"><rect id="Background" x="0" y="0" width="390" height="844" rx="0" fill="#f8fafc"/>
+<g id="Header">
+<rect x="0" y="0" width="390" height="60" rx="0" fill="#1e3a8a"/>
+<text x="16" y="37" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="start">RallyRank</text>
+</g>
+<text x="16" y="108" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="700" fill="#1e293b" text-anchor="start">Create an account</text>
+<g id="Field Full name">
+<text x="16" y="146" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#1e293b" text-anchor="start">Full name</text>
+<rect x="16" y="154" width="358" height="44" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+<text x="28" y="182" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">Player One</text>
+</g>
+<g id="Field Email">
+<text x="16" y="228" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#1e293b" text-anchor="start">Email</text>
+<rect x="16" y="236" width="358" height="44" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+<text x="28" y="264" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">name@example.com</text>
+</g>
+<g id="Field Password">
+<text x="16" y="310" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#1e293b" text-anchor="start">Password</text>
+<rect x="16" y="318" width="358" height="44" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+<text x="28" y="346" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">••••••••</text>
+<text x="16" y="380" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">At least 8 characters</text>
+</g>
+<g id="Field Confirm password">
+<text x="16" y="410" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#1e293b" text-anchor="start">Confirm password</text>
+<rect x="16" y="418" width="358" height="44" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+<text x="28" y="446" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">••••••••</text>
+</g>
+<g id="Button Create account">
+<rect x="16" y="482" width="358" height="44" rx="4" fill="#15803d"/>
+<text x="195.0" y="510" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle">Create account</text>
+</g>
+<text x="195" y="554" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#1e3a8a" text-anchor="middle">Already have an account? Log in</text></svg>
