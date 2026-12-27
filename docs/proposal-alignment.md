@@ -38,9 +38,23 @@ checks the same JWT (`JWT_SECRET`) and uses the same PostgreSQL database.
 
 ## Commitments to remember for the viva
 
-1. Checkout is simulated - no real payments. RallyRank collects the total, keeps a 10% commission and owes the
-   rest to the seller, but all of this is only recorded. A real payment gateway is future scope.
+1. Checkout is simulated - no real payments. A real payment gateway is future scope.
 2. Ranking is rule-based and deterministic (same input, same result); Elo/Glicko is future scope.
 3. Success is measured by the 10 MVP acceptance criteria (Appendix B).
 4. JWT has token expiry **and logout handling** (Proposal 4.C). Logout stores the token's id in
    `revoked_tokens`, and both Node and PHP refuse it from then on (task A4).
+
+## Scope rule
+
+Build what the approved proposal promises first. A new idea goes in the list below, not into the code. It is
+built only after the MVP works and the supervisor agrees.
+
+| Idea                                                 | Where it comes from                                       | State           |
+| ---------------------------------------------------- | --------------------------------------------------------- | --------------- |
+| Seller commission (10%) and payout                   | Proposal, Future Scope 10 (business model)                | Future scope    |
+| Real payment gateway                                 | Proposal, Future Scope 4                                  | Future scope    |
+| Elo or Glicko ratings                                | Proposal, Future Scope 1                                  | Future scope    |
+| Tournaments and brackets                             | Proposal, Future Scope 2                                  | Future scope    |
+| Apply in the app to become a seller or venue manager | Our idea. For now an administrator changes the role (AD1) | Possible update |
+
+When something is added later, write down the date, the reason and the supervisor's answer here.

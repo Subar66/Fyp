@@ -293,34 +293,10 @@ and quantities. The server reads the prices and works out the total.
 `orders` is a list because a cart with products from two sellers becomes two orders. Each seller can then
 change the status of their own order without changing the other seller's.
 
-**Payment flow (simulated).** RallyRank is the marketplace between the buyer and the seller:
+**Payment is simulated.** The order is saved with the status `paid_simulated`. No real money moves and no
+card details are collected. Real payments and seller commissions are future scope in the proposal.
 
-1. The buyer pays RallyRank the full total.
-2. RallyRank keeps a commission and owes the rest to the seller.
-3. When the order is delivered, `payout_status` changes from `pending` to `paid_simulated`.
-4. If the order is cancelled, the buyer gets the full total back and the seller gets no payout.
-
-`commission` = `total` x the rate, rounded to two decimals. `seller_payout` = `total` - `commission`, so the
-two always add up. The rate is one setting (10%). It is saved on each order, so changing
-it later does not change old orders. Only the seller and administrators see the commission and payout.
-
-`GET /shop/manage/orders` item:
-
-```json
-{
-  "id": 12,
-  "status": "paid_simulated",
-  "total": "10300.00",
-  "commission_rate": "0.10",
-  "commission": "1030.00",
-  "seller_payout": "9270.00",
-  "payout_status": "pending"
-}
-```
-
-No real money moves and no card details are collected. The proposal keeps real payments for future scope.
-SH3 adds the columns `seller_id`, `commission_rate`, `commission`, `seller_payout` and `payout_status` to
-`orders`.
+SH3 adds the column `seller_id` to `orders`.
 
 ## 7. Talk (Node)
 
