@@ -16,16 +16,6 @@
       "request": "launch",
       "url": "http://localhost:5173",
       "webRoot": "${workspaceFolder}/client/src"
-    },
-    {
-      "name": "Debug API tests (Vitest)",
-      "type": "node",
-      "request": "launch",
-      "program": "${workspaceFolder}/node_modules/vitest/vitest.mjs",
-      "args": ["run"],
-      "cwd": "${workspaceFolder}/server",
-      "console": "integratedTerminal",
-      "skipFiles": ["<node_internals>/**"]
     }
   ]
 }

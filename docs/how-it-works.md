@@ -48,13 +48,13 @@ requests to PHP.
 
 ## 4. Tools for working on the code
 
-| Tool               | What it does here                                                          |
-| ------------------ | -------------------------------------------------------------------------- |
-| Docker             | Runs PostgreSQL and PHP the same way on any computer                       |
-| npm                | Installs packages and runs the commands in `package.json`                  |
-| Vitest + Supertest | Run the automated tests, which send real requests to the API               |
-| ESLint, Prettier   | ESLint finds likely mistakes. Prettier keeps the formatting the same       |
-| Git, GitHub        | Save versions of the code. GitHub Actions runs the checks on pull requests |
+| Tool             | What it does here                                                             |
+| ---------------- | ----------------------------------------------------------------------------- |
+| Docker           | Runs PostgreSQL and PHP the same way on any computer                          |
+| npm              | Installs packages and runs the commands in `package.json`                     |
+| Supertest        | Sends real requests to the API in the tests. Node's own test runner runs them |
+| ESLint, Prettier | ESLint finds likely mistakes. Prettier keeps the formatting the same          |
+| Git, GitHub      | Save versions of the code. GitHub Actions runs the checks on pull requests    |
 
 ## 5. What happens when someone logs in
 

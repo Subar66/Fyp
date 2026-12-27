@@ -9,7 +9,7 @@ Pickleball super app: verified match **Rank**ing, **Play** (player discovery), *
 | API      | Node.js + Express (auth, Rank, Play, Talk, Admin, Socket.IO) |
 | PHP API  | PHP 8.3 (Book + Shop), same JWT and database                 |
 | Database | PostgreSQL 16 (SQL migrations in `server/src/db/migrations`) |
-| Tooling  | npm workspaces, ESLint 9, Prettier, Vitest + Supertest, CI   |
+| Tooling  | npm workspaces, ESLint, Prettier, Supertest, GitHub Actions  |
 
 > This follows the **submitted proposal**: a "Node.js and PHP REST API". Node is the front door
 > (the browser only calls `/api/...`); it forwards `/api/book` and `/api/shop` to the PHP service.
@@ -17,7 +17,7 @@ Pickleball super app: verified match **Rank**ing, **Play** (player discovery), *
 
 ## 1. Install once
 
-- [Node.js 20 or newer](https://nodejs.org) (22 LTS recommended) - check with `node -v`
+- [Node.js 22 or newer](https://nodejs.org) - check with `node -v`
 - [Git](https://git-scm.com) and [VS Code](https://code.visualstudio.com)
 - **Either** [Docker Desktop](https://www.docker.com/products/docker-desktop) **or** a local
   [PostgreSQL 16](https://www.postgresql.org/download/) (see "No Docker?" below)
@@ -69,7 +69,7 @@ credentials, edit `DATABASE_URL` in `server/.env` (PHP reads the same file).
 
 In VS Code, press **Cmd/Ctrl + Shift + B** to start everything. **Terminal > Run Task...** lists the other
 actions. **Run and Debug (F5)** has
-"Debug API (Node)", "Debug Client (Chrome)" and "Debug API tests". For client debugging, start
+"Debug API (Node)" and "Debug Client (Chrome)". For client debugging, start
 `npm run dev -w client` first. Open `server/requests.http` and click **Send Request** to try the API
 (REST Client extension).
 
@@ -92,8 +92,8 @@ rallyrank/
       middleware/        auth (JWT + requireRole), error handling
       modules/           rank, play, talk, admin  (Book and Shop live in php-api/)
       routes/            /api router + health check
-    tests/               Vitest + Supertest
-  docs/                  ranking rules, user stories, API design, wireframes, style guide
+    tests/               Supertest, run by Node's own test runner
+  docs/                  ranking rules, user stories, API design, ERD, wireframes, app design
   .vscode/               settings, extensions, debug configs, tasks
 ```
 

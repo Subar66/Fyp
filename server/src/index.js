@@ -7,7 +7,7 @@ const app = createApp();
 const server = http.createServer(app);
 
 // Socket.IO: used later for live notifications and session/status updates.
-const io = new Server(server, { cors: { origin: env.clientOrigin } });
+const io = new Server(server);
 app.set('io', io);
 io.on('connection', (socket) => {
   socket.emit('welcome', { message: 'Connected to RallyRank realtime' });
