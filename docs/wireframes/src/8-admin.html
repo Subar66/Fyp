@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>8. Admin dashboard</title>
+    <link rel="stylesheet" href="wireframe.css" />
+  </head>
+  <body>
+    <h1>8. Admin dashboard</h1>
+    <p class="sub">
+      Stories US32 to US36. Tasks AD1 to AD4. Desktop first, because administrators work with long
+      lists.
+    </p>
+    <div class="row">
+      <figure class="wide">
+        <figcaption>30. Overview</figcaption>
+        <div class="screen">
+          <div class="bar">
+            <span>RallyRank Admin</span
+            ><span>Overview &nbsp; Users &nbsp; Disputes &nbsp; Reports &nbsp; Manage</span>
+          </div>
+          <div class="body">
+            <b>Needs action</b>
+            <div class="two">
+              <div class="card">
+                <div class="score">2</div>
+                <div class="center">Open disputes</div>
+              </div>
+              <div class="card">
+                <div class="score">1</div>
+                <div class="center">Flagged matches</div>
+              </div>
+              <div class="card">
+                <div class="score">3</div>
+                <div class="center">Open reports</div>
+              </div>
+            </div>
+            <b>Totals</b>
+            <table>
+              <tr>
+                <th>Item</th>
+                <th>Count</th>
+              </tr>
+              <tr>
+                <td>Users</td>
+                <td>48</td>
+              </tr>
+              <tr>
+                <td>Matches</td>
+                <td>120</td>
+              </tr>
+              <tr>
+                <td>Confirmed matches</td>
+                <td>104</td>
+              </tr>
+              <tr>
+                <td>Bookings</td>
+                <td>36</td>
+              </tr>
+              <tr>
+                <td>Orders</td>
+                <td>15</td>
+              </tr>
+              <tr>
+                <td>Active communities</td>
+                <td>5</td>
+              </tr>
+              <tr>
+                <td>Disputes</td>
+                <td>6</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <p class="note">
+          Work to do comes first, then the seven counts from the proposal. The numbers are examples.
+        </p>
+      </figure>
+      <figure class="wide">
+        <figcaption>31. Users</figcaption>
+        <div class="screen">
+          <div class="bar">
+            <span>RallyRank Admin</span
+            ><span>Overview &nbsp; Users &nbsp; Disputes &nbsp; Reports &nbsp; Manage</span>
+          </div>
+          <div class="body">
+            <div class="two">
+              <div>
+                <label>Search</label>
+                <div class="in">Name or email</div>
+              </div>
+              <div>
+                <label>Role</label>
+                <div class="in">All roles</div>
+              </div>
+            </div>
+            <table>
+              <tr>
+                <th>Name</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+              <tr>
+                <td>Player A</td>
+                <td>Player</td>
+                <td>Active</td>
+                <td>Change role | Suspend</td>
+              </tr>
+              <tr>
+                <td>Manager A</td>
+                <td>Venue manager</td>
+                <td>Active</td>
+                <td>Change role | Suspend</td>
+              </tr>
+              <tr>
+                <td>Seller A</td>
+                <td>Seller</td>
+                <td>Suspended</td>
+                <td>Change role | Restore</td>
+              </tr>
+              <tr>
+                <td>Admin (you)</td>
+                <td>Administrator</td>
+                <td>Active</td>
+                <td>-</td>
+              </tr>
+            </table>
+            <div class="msg">
+              Suspend Player A? They will be logged out at once. &nbsp;
+              <b>[Cancel] &nbsp; [Suspend]</b>
+            </div>
+          </div>
+        </div>
+        <p class="note">Administrators cannot change their own role or suspend themselves.</p>
+      </figure>
+    </div>
+    <div class="row">
+      <figure class="wide">
+        <figcaption>32. Resolve a dispute</figcaption>
+        <div class="screen">
+          <div class="bar">
+            <span>RallyRank Admin</span
+            ><span>Overview &nbsp; Users &nbsp; Disputes &nbsp; Reports &nbsp; Manage</span>
+          </div>
+          <div class="body">
+            <b>Match 58, Singles</b>
+            <div class="two">
+              <div class="card">
+                <b>Submitted by Player A</b>
+                <div class="score">11 - 6</div>
+                <div class="small">Player A beat Player B</div>
+              </div>
+              <div class="card">
+                <b>Disputed by Player B</b>
+                <p>"The score was 11 - 9."</p>
+              </div>
+            </div>
+            <div class="chips">
+              <span class="chip on">Correct the score</span
+              ><span class="chip">Accept as submitted</span><span class="chip">Void the match</span>
+            </div>
+            <div class="two">
+              <div>
+                <label>Player A</label>
+                <div class="in">11</div>
+              </div>
+              <div>
+                <label>Player B</label>
+                <div class="in">9</div>
+              </div>
+            </div>
+            <div>
+              <label>Note (both players will see this)</label>
+              <div class="in">Both players agreed on 11 - 9</div>
+            </div>
+            <div class="btn main end">Save decision</div>
+          </div>
+        </div>
+        <p class="note">
+          Points are added only after Accept or Correct. Flagged repeat matches use the same screen.
+        </p>
+      </figure>
+      <figure class="wide">
+        <figcaption>33. Reported content</figcaption>
+        <div class="screen">
+          <div class="bar">
+            <span>RallyRank Admin</span
+            ><span>Overview &nbsp; Users &nbsp; Disputes &nbsp; Reports &nbsp; Manage</span>
+          </div>
+          <div class="body">
+            <div class="chips">
+              <span class="chip on">Open (3)</span><span class="chip">Closed</span>
+            </div>
+            <table>
+              <tr>
+                <th>Content</th>
+                <th>Reason</th>
+                <th>Reported</th>
+                <th>Actions</th>
+              </tr>
+              <tr>
+                <td>Post by Player D</td>
+                <td>Spam</td>
+                <td>Today</td>
+                <td>View | Hide | Dismiss</td>
+              </tr>
+              <tr>
+                <td>Comment by Player E</td>
+                <td>Rude</td>
+                <td>Today</td>
+                <td>View | Hide | Dismiss</td>
+              </tr>
+              <tr>
+                <td>Post by Player F</td>
+                <td>Off topic</td>
+                <td>Yesterday</td>
+                <td>View | Hide | Dismiss</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <p class="note">
+          Hidden content disappears for members but stays in the database as a record.
+        </p>
+      </figure>
+    </div>
+  </body>
+</html>

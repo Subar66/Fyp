@@ -1,43 +1,83 @@
-import { NavLink, Outlet } from 'react-router-dom';
+import { useState } from 'react';
+import { NavLink, Outlet, useNavigate } from 'react-router-dom';
+import { useAuth } from '../auth/AuthContext.js';
+import Logo from './Logo.jsx';
+import { Alert } from './ui.jsx';
 
-const MODULES = [
+const EVERYONE = [
   { to: '/rank', label: 'Rank' },
   { to: '/play', label: 'Play' },
   { to: '/book', label: 'Book' },
   { to: '/shop', label: 'Shop' },
   { to: '/talk', label: 'Talk' },
-  { to: '/admin', label: 'Admin' },
 ];
 
+// One extra item for each role that has its own area.
+const BY_ROLE = {
+  venue_manager: [{ to: '/manage/venue', label: 'My venue' }],
+  seller: [{ to: '/manage/shop', label: 'My shop' }],
+  admin: [{ to: '/admin', label: 'Admin' }],
+};
+
 export default function Layout() {
+  const { user, loading, logout } = useAuth();
+  const navigate = useNavigate();
+  const [error, setError] = useState(null);
+
+  async function handleLogout() {
+    setError(null);
+    try {
+      await logout();
+      navigate('/login');
+    } catch {
+      setError('You are still logged in, because the server could not be reached. Try again.');
+    }
+  }
+
   return (
-    <div className="min-h-screen flex flex-col">
-      <header className="bg-court text-white">
-        <div className="mx-auto max-w-5xl px-4 py-3 flex items-center justify-between">
-          <NavLink to="/" className="text-xl font-bold tracking-tight">
-            Rally<span className="text-brand-500">Rank</span>
+    <div className="page">
+      <header className="site-header">
+        <div className="header-bar">
+          <NavLink to="/" className="logo">
+            <Logo />
+            RallyRank
           </NavLink>
-          <nav className="flex gap-1 text-sm">
-            {MODULES.map((m) => (
-              <NavLink
-                key={m.to}
-                to={m.to}
-                className={({ isActive }) =>
-                  `rounded px-3 py-1.5 hover:bg-white/10 ${isActive ? 'bg-white/20 font-semibold' : ''}`
-                }
-              >
+          <div className="account-nav">
+            {user && (
+              <>
+                <NavLink to="/account" className="nav-link">
+                  {user.name}
+                </NavLink>
+                <button type="button" onClick={handleLogout} className="nav-link">
+                  Log out
+                </button>
+              </>
+            )}
+            {!user && !loading && (
+              <>
+                <NavLink to="/login" className="nav-link">
+                  Log in
+                </NavLink>
+                <NavLink to="/register" className="nav-link">
+                  Sign up
+                </NavLink>
+              </>
+            )}
+          </div>
+          <nav aria-label="Main" className="main-nav">
+            {[...EVERYONE, ...(BY_ROLE[user?.role] ?? [])].map((m) => (
+              <NavLink key={m.to} to={m.to} className="nav-link">
                 {m.label}
               </NavLink>
             ))}
           </nav>
         </div>
       </header>
-      <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-8">
+      <main className="content stack">
+        {error && <Alert>{error}</Alert>}
         <Outlet />
       </main>
-      <footer className="border-t py-4 text-center text-xs text-slate-500">
-        RallyRank prototype - final-year project
-      </footer>
+      <footer className="site-footer">RallyRank prototype - final-year project</footer>
     </div>
   );
 }

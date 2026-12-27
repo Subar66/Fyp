@@ -1,0 +1,48 @@
+Summary,Issue Type,Priority,Status,Labels,Labels,Description
+P1: Apply supervisor feedback to the proposal and finalise references,Task,High,Done,sprint-1,general,Priority: Must. Estimate: 6 h. Depends on: none. Done when: Updated proposal approved by supervisor
+"P2: Set up GitHub repo, Trello/Jira board and risk register",Task,High,In Progress,sprint-1,general,"Priority: Must. Estimate: 4 h. Depends on: none. Done when: Repo (done), board and risk register created; this backlog imported"
+P3: Research ranking approach (DUPR / USA Pickleball ideas) and decide the point rules,Task,High,Done,sprint-1,rank,Priority: Must. Estimate: 6 h. Depends on: none. Done when: docs/ranking-rules.md complete with worked examples
+R1: Write user stories and acceptance criteria for 4 roles and 6 modules,Task,High,In Progress,sprint-1,general,Priority: Must. Estimate: 8 h. Depends on: P1. Done when: Stories prioritised (Must/Should/Could) and agreed with supervisor
+"R2: Wireframes: sign-up, profile, match entry/confirm, leaderboard, player search",Task,High,Done,sprint-1,rank-play,Priority: Must. Estimate: 6 h. Depends on: R1. Done when: Wireframes reviewed and saved in docs/
+A1: Convert the ERD into an SQL schema and migration scripts,Task,High,Done,sprint-1,general,Priority: Must. Estimate: 8 h. Depends on: none. Done when: Schema migrates on a clean database and loads seed data
+"A3: Project scaffold: React, Node/Express, PHP API, PostgreSQL, Docker, VS Code setup",Task,High,Done,sprint-1,general,"Priority: Must. Estimate: 8 h. Depends on: P2. Done when: Home page shows API, Database and PHP pills green"
+"P4: Competitor UI review (DUPR, Pickleheads, PickleballCentral) for layout ideas",Task,Medium,To Do,sprint-2,general,Priority: Should. Estimate: 4 h. Depends on: none. Done when: Screenshot notes with 5+ layout decisions
+"R3: Wireframes: venue and booking, shop, communities, admin dashboard",Task,High,To Do,sprint-2,book-shop-talk-admin,Priority: Must. Estimate: 6 h. Depends on: R1. Done when: Wireframes reviewed and saved
+"R4: Navigation map and UI style guide (colours, fonts, components)",Task,Medium,To Do,sprint-2,general,Priority: Should. Estimate: 5 h. Depends on: R2. Done when: Style guide applied to the client
+A2: API design: REST route list with request/response formats (Node and PHP),Task,High,To Do,sprint-2,general,Priority: Must. Estimate: 4 h. Depends on: A1. Done when: docs/api-routes.md covers all six modules
+"A4: Auth and RBAC: register/login, password hashing, JWT with expiry and logout handling, role middleware",Task,High,To Do,sprint-2,general,Priority: Must. Estimate: 10 h. Depends on: A3. Done when: 4 roles enforced in Node and PHP; logout invalidates the token
+"RP1: Player profile create/edit (name, location, gender, formats played)",Task,High,To Do,sprint-3,rank,Priority: Must. Estimate: 6 h. Depends on: A4. Done when: Profile saved and shown for a logged-in player
+RP2: Match creation and score entry (API + UI) for all ranking categories,Task,High,To Do,sprint-3,rank,Priority: Must. Estimate: 10 h. Depends on: RP1. Done when: Player A can submit a match; stored as pending
+RP3: Opponent confirmation and dispute flag (pending to confirmed/disputed),Task,High,To Do,sprint-3,rank,Priority: Must. Estimate: 8 h. Depends on: RP2. Done when: Player B can confirm or dispute; disputed match is frozen
+RP4: Ranking engine: deterministic points rules per category,Task,High,To Do,sprint-3,rank,"Priority: Must. Estimate: 10 h. Depends on: RP3, P3. Done when: Same inputs always give the same update; rules match P3 document"
+RP5: Leaderboards by category and match history,Task,High,To Do,sprint-4,rank,Priority: Must. Estimate: 6 h. Depends on: RP4. Done when: Confirmed match changes leaderboard and both histories
+"TS1: Unit tests: ranking calculations, validation rules, repeated-match flagging",Task,High,To Do,sprint-4,rank,"Priority: Must. Estimate: 6 h. Depends on: RP4. Done when: Ranking tests pass, including edge cases (repeat matches, ties)"
+RP6: Player search and filters,Task,High,To Do,sprint-4,play,Priority: Must. Estimate: 4 h. Depends on: RP1. Done when: Player can find another player by name/category
+RP7: Challenges and invitations,Task,Low,To Do,sprint-4,play,"Priority: Could. Estimate: 5 h. Depends on: RP6. Done when: Player can send, accept and decline a challenge"
+RP8: Open games and session management,Task,High,To Do,sprint-4,play,Priority: Must. Estimate: 6 h. Depends on: RP6. Done when: Player can create and join an open game
+B1: Venue and court-slot management for venue managers (CRUD),Task,High,To Do,sprint-4,book,Priority: Must. Estimate: 8 h. Depends on: A4. Done when: Venue manager creates venue and slots
+B3: Venue listing page with Leaflet / OpenStreetMap map,Task,Medium,To Do,sprint-5,book,Priority: Should. Estimate: 6 h. Depends on: B1. Done when: Venues shown on list and map
+"B2: Court availability, booking and cancellation (prevent double booking)",Task,High,To Do,sprint-5,book,Priority: Must. Estimate: 10 h. Depends on: B1. Done when: Player books and cancels; slot cannot be double booked
+"B4: Booking history for players and venues, and notifications",Task,Medium,To Do,sprint-5,book,Priority: Should. Estimate: 6 h. Depends on: B2. Done when: History page and booking notification work
+SH1: Product model and seller product management,Task,High,To Do,sprint-5,shop,"Priority: Must. Estimate: 8 h. Depends on: A4. Done when: Seller adds, edits and removes products"
+"SH2: Catalogue with categories, search and filter",Task,High,To Do,sprint-6,shop,"Priority: Must. Estimate: 7 h. Depends on: SH1. Done when: Products can be browsed, searched and filtered"
+SH3: Cart and simulated checkout,Task,High,To Do,sprint-6,shop,Priority: Must. Estimate: 9 h. Depends on: SH2. Done when: Cart totals correct; stock checked; order created
+SH4: Order history and seller order management,Task,High,To Do,sprint-6,shop,Priority: Must. Estimate: 6 h. Depends on: SH3. Done when: Buyer sees orders; seller updates status
+T1: Community create / join,Task,High,To Do,sprint-6,talk,Priority: Must. Estimate: 6 h. Depends on: A4. Done when: User creates and joins a community
+"T2: Posts, comments and reactions",Task,High,To Do,sprint-6,talk,"Priority: Must. Estimate: 9 h. Depends on: T1. Done when: Members can post, comment and react"
+T3: Report content and moderation queue,Task,High,To Do,sprint-7,talk,Priority: Must. Estimate: 6 h. Depends on: T2. Done when: Reported content reaches admin/moderator queue
+T4: Community UI polish and notifications,Task,Low,To Do,sprint-7,talk,Priority: Could. Estimate: 4 h. Depends on: T2. Done when: Notifications for replies/joins; UI consistent with style guide
+AD1: Admin dashboard: user and role management,Task,High,To Do,sprint-7,admin,"Priority: Must. Estimate: 8 h. Depends on: A4. Done when: Admin can view, suspend and change roles"
+AD2: Dispute and report resolution screens,Task,High,To Do,sprint-7,admin,"Priority: Must. Estimate: 7 h. Depends on: RP3, T3. Done when: Admin resolves a disputed match and a reported post"
+"AD5: Security hardening: input validation, rate limiting, parameterised queries, headers",Task,High,To Do,sprint-7,admin,Priority: Must. Estimate: 4 h. Depends on: A4. Done when: Validation on all forms; rate limit on login; no raw SQL concatenation
+TS2: API integration tests (Supertest) for core workflows,Task,High,To Do,sprint-7,general,"Priority: Must. Estimate: 6 h. Depends on: AD5. Done when: Tests cover match, booking, order and community flows"
+"AD3: Admin management of venues, bookings, products, orders and communities",Task,High,To Do,sprint-8,admin,"Priority: Must. Estimate: 6 h. Depends on: B2, SH3, T1. Done when: Each list has view and moderate actions"
+"AD4: Basic analytics (users, matches, confirmations, bookings, orders, communities, disputes)",Task,Medium,To Do,sprint-8,admin,Priority: Should. Estimate: 5 h. Depends on: AD1. Done when: Dashboard shows the 7 counts from the proposal
+TS3: Role-based access tests (unauthorised actions blocked),Task,High,To Do,sprint-8,admin,Priority: Must. Estimate: 4 h. Depends on: AD1. Done when: Test matrix of role x action passes in Node and PHP
+TS4: Functional / end-to-end tests mapped to the 10 MVP acceptance criteria,Task,High,To Do,sprint-8,general,Priority: Must. Estimate: 6 h. Depends on: TS2. Done when: Each Appendix B criterion has a pass/fail result with evidence
+TS6: Security checks and bug fixing,Task,High,To Do,sprint-8,general,Priority: Must. Estimate: 4 h. Depends on: TS4. Done when: No open critical or high bugs
+"D1: Deploy Node, PHP, client and database to cloud/PaaS with seed data and demo accounts",Task,High,To Do,sprint-8,general,Priority: Must. Estimate: 8 h. Depends on: TS6. Done when: Public demo URL works for all four roles
+TS5: Usability test with about 5 users and fix list,Task,Medium,To Do,sprint-9,general,Priority: Should. Estimate: 4 h. Depends on: TS4. Done when: Results table and top fixes applied
+D2: User and admin guide,Task,Medium,To Do,sprint-9,general,Priority: Should. Estimate: 5 h. Depends on: D1. Done when: Guide with screenshots for each role
+"D3: Final report (results, evaluation, evidence screenshots)",Task,High,To Do,sprint-9,general,Priority: Must. Estimate: 8 h. Depends on: TS4. Done when: Report complete and reviewed by supervisor
+D4: Demo script and viva preparation,Task,High,To Do,sprint-9,general,Priority: Must. Estimate: 4 h. Depends on: D1. Done when: Rehearsed 10-minute demo and Q&A notes

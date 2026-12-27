@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>5. Venues and court booking</title>
+    <link rel="stylesheet" href="wireframe.css" />
+  </head>
+  <body>
+    <h1>5. Venues and court booking</h1>
+    <p class="sub">Stories US18 to US22. Tasks B1 to B4.</p>
+    <div class="row">
+      <figure>
+        <figcaption>16. Venues</figcaption>
+        <div class="screen">
+          <div class="bar"><span>RallyRank</span><span>(2) Me</span></div>
+          <div class="body">
+            <div class="chips"><span class="chip on">List</span><span class="chip">Map</span></div>
+            <div>
+              <label>Search</label>
+              <div class="in">Name or area</div>
+            </div>
+            <div class="map">Map (OpenStreetMap)</div>
+            <div class="card">
+              <b>Venue A</b>
+              <div class="small">Kathmandu</div>
+              <div class="small">2 courts, from Rs 500 an hour</div>
+            </div>
+            <div class="card">
+              <b>Venue B</b>
+              <div class="small">Lalitpur</div>
+              <div class="small">1 court, from Rs 400 an hour</div>
+            </div>
+          </div>
+          <div class="tabs">
+            <span>Rank</span><span>Play</span><span class="on">Book</span><span>Shop</span
+            ><span>Talk</span>
+          </div>
+        </div>
+        <p class="note">The list works without the map, so the map can be cut if time is short.</p>
+      </figure>
+      <figure>
+        <figcaption>17. Pick a slot</figcaption>
+        <div class="screen">
+          <div class="bar"><span>&lt; Venues</span></div>
+          <div class="body">
+            <b>Venue A</b>
+            <div class="small">Kathmandu</div>
+            <div class="chips">
+              <span class="chip on">Mon 8</span><span class="chip">Tue 9</span
+              ><span class="chip">Wed 10</span><span class="chip">Thu 11</span>
+            </div>
+            <table>
+              <tr>
+                <th>Court 1</th>
+                <th></th>
+              </tr>
+              <tr>
+                <td>07:00 - 08:00</td>
+                <td>Rs 500</td>
+              </tr>
+              <tr>
+                <td>08:00 - 09:00</td>
+                <td>Booked</td>
+              </tr>
+              <tr>
+                <td>17:00 - 18:00</td>
+                <td>Rs 500</td>
+              </tr>
+            </table>
+            <table>
+              <tr>
+                <th>Court 2</th>
+                <th></th>
+              </tr>
+              <tr>
+                <td>07:00 - 08:00</td>
+                <td>Rs 500</td>
+              </tr>
+            </table>
+            <div class="btn main end">Book 07:00, Court 1</div>
+          </div>
+          <div class="tabs">
+            <span>Rank</span><span>Play</span><span class="on">Book</span><span>Shop</span
+            ><span>Talk</span>
+          </div>
+        </div>
+        <p class="note">
+          <b>Rules:</b> booked slots stay visible but cannot be chosen. Past slots are not shown.
+        </p>
+      </figure>
+      <figure>
+        <figcaption>18. Slot already taken</figcaption>
+        <div class="screen">
+          <div class="bar"><span>&lt; Venue A</span></div>
+          <div class="body">
+            <div class="msg">Someone has just booked this slot. Please choose another time.</div>
+            <table>
+              <tr>
+                <th>Court 1</th>
+                <th></th>
+              </tr>
+              <tr>
+                <td>07:00 - 08:00</td>
+                <td>Booked</td>
+              </tr>
+              <tr>
+                <td>08:00 - 09:00</td>
+                <td>Booked</td>
+              </tr>
+              <tr>
+                <td>17:00 - 18:00</td>
+                <td>Rs 500</td>
+              </tr>
+            </table>
+            <div class="btn end">Choose a slot</div>
+          </div>
+          <div class="tabs">
+            <span>Rank</span><span>Play</span><span class="on">Book</span><span>Shop</span
+            ><span>Talk</span>
+          </div>
+        </div>
+        <p class="note">
+          <b>Two players at once:</b> the database lets only one booking through. The other player
+          sees this.
+        </p>
+      </figure>
+      <figure>
+        <figcaption>19. My bookings</figcaption>
+        <div class="screen">
+          <div class="bar"><span>RallyRank</span><span>(2) Me</span></div>
+          <div class="body">
+            <div class="chips">
+              <span class="chip on">Coming up</span><span class="chip">Past</span>
+            </div>
+            <div class="card">
+              <div class="line">
+                <div><b>Venue A, Court 1</b></div>
+                <div>Booked</div>
+              </div>
+              <div class="small">Mon 8, 07:00 - 08:00</div>
+              <div class="btn">Cancel booking</div>
+            </div>
+            <div class="card">
+              <div class="line">
+                <div><b>Venue B, Court 1</b></div>
+                <div>Cancelled</div>
+              </div>
+              <div class="small">Sat 6, 18:00 - 19:00</div>
+              <div class="small">Cancelled by the venue</div>
+            </div>
+          </div>
+          <div class="tabs">
+            <span>Rank</span><span>Play</span><span class="on">Book</span><span>Shop</span
+            ><span>Talk</span>
+          </div>
+        </div>
+        <p class="note">
+          Cancelling asks for confirmation first. It is not offered after the start time.
+        </p>
+      </figure>
+      <figure>
+        <figcaption>20. My venue (venue manager)</figcaption>
+        <div class="screen">
+          <div class="bar"><span>RallyRank</span><span>My venue</span></div>
+          <div class="body">
+            <div class="line">
+              <div><b>Venue A</b></div>
+              <div><u>Edit</u></div>
+            </div>
+            <div class="chips">
+              <span class="chip on">Slots</span><span class="chip">Bookings</span>
+            </div>
+            <div>
+              <label>Court</label>
+              <div class="in">Court 1</div>
+            </div>
+            <div class="two">
+              <div>
+                <label>Date</label>
+                <div class="in">Mon 8</div>
+              </div>
+              <div>
+                <label>Price</label>
+                <div class="in">500</div>
+              </div>
+            </div>
+            <div class="two">
+              <div>
+                <label>From</label>
+                <div class="in">07:00</div>
+              </div>
+              <div>
+                <label>To</label>
+                <div class="in">08:00</div>
+              </div>
+            </div>
+            <div class="btn main">Add slot</div>
+            <table>
+              <tr>
+                <th>Slot</th>
+                <th>Status</th>
+              </tr>
+              <tr>
+                <td>07:00, Court 1</td>
+                <td>Booked</td>
+              </tr>
+              <tr>
+                <td>08:00, Court 1</td>
+                <td>Free</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <p class="note">
+          <b>Rules:</b> own venues only. A slot that overlaps another on the same court is rejected.
+        </p>
+      </figure>
+    </div>
+  </body>
+</html>

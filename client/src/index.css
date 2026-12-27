@@ -1,14 +1,455 @@
-@import 'tailwindcss';
+/* RallyRank styles, in plain CSS. The rules behind them are in docs/style-guide.md.
+   1 Colours | 2 Base | 3 Page layout | 4 Text and spacing | 5 Components */
 
-@theme {
-  --color-brand-50: #f0fdf4;
-  --color-brand-100: #dcfce7;
-  --color-brand-500: #22c55e;
-  --color-brand-600: #16a34a;
-  --color-brand-700: #15803d;
-  --color-court: #1e3a8a;
+/* ---------- 1. Colours ---------- */
+:root {
+  /* Main colour: buttons and links use 700. The brighter 600 is only for the logo. */
+  --orange-50: #fff7ed;
+  --orange-600: #ea580c;
+  --orange-700: #c2410c;
+  --orange-800: #9a3412;
+
+  /* Warm greys: text, lines and backgrounds. */
+  --stone-50: #fafaf9;
+  --stone-100: #f5f5f4;
+  --stone-200: #e7e5e4;
+  --stone-300: #d6d3d1;
+  --stone-400: #a8a29e;
+  --stone-500: #78716c;
+  --stone-600: #57534e;
+  --stone-800: #292524;
+
+  /* Status colours. */
+  --green-50: #f0fdf4;
+  --green-100: #dcfce7;
+  --green-700: #15803d;
+  --green-800: #166534;
+  --amber-100: #fef3c7;
+  --amber-700: #b45309;
+  --amber-900: #78350f;
+  --red-50: #fef2f2;
+  --red-100: #fee2e2;
+  --red-700: #b91c1c;
+  --red-800: #991b1b;
+}
+
+/* ---------- 2. Base: remove the browser's own spacing and styles ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  @apply bg-slate-50 text-slate-800 antialiased;
+  background: var(--stone-50);
+  color: var(--stone-800);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+.text-title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+h2,
+.text-section {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+button,
+input {
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+}
+
+code {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 8px 0;
+}
+
+th {
+  color: var(--stone-600);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+tr {
+  border-bottom: 1px solid var(--stone-200);
+}
+
+thead tr {
+  border-bottom-color: var(--stone-300);
+}
+
+tbody tr:last-child {
+  border-bottom: 0;
+}
+
+:focus-visible {
+  outline: 3px solid var(--stone-800);
+  outline-offset: 2px;
+}
+
+/* ---------- 3. Page layout ---------- */
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--stone-300);
+  background: white;
+}
+
+.header-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 16px;
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 8px 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 800;
+  line-height: 28px;
+}
+
+.logo-mark {
+  width: 32px;
+  height: 32px;
+}
+
+/* Phone first: the main menu takes its own row. */
+.main-nav,
+.account-nav {
+  display: flex;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.main-nav {
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  background: var(--stone-100);
+}
+
+/* React Router adds "active" to the link of the page that is open. */
+.nav-link.active {
+  background: var(--orange-50);
+  color: var(--orange-700);
+  font-weight: 600;
+}
+
+.content {
+  flex: 1;
+  width: 100%;
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+.site-footer {
+  padding: 16px 0;
+  border-top: 1px solid var(--stone-300);
+  color: var(--stone-600);
+  font-size: 14px;
+  line-height: 20px;
+  text-align: center;
+}
+
+/* Larger screens: logo, menu and account links share one row. */
+@media (min-width: 768px) {
+  .main-nav {
+    width: auto;
+  }
+
+  .account-nav {
+    order: 1;
+  }
+}
+
+/* ---------- 4. Text and spacing ---------- */
+
+/* Puts equal space between the items inside. */
+.stack > * + * {
+  margin-top: 24px;
+}
+
+.stack-medium > * + * {
+  margin-top: 16px;
+}
+
+.stack-small > * + * {
+  margin-top: 12px;
+}
+
+.stack-tight > * + * {
+  margin-top: 8px;
+}
+
+/* Places items side by side and wraps them on small screens. */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.row-tight {
+  gap: 8px;
+}
+
+.text-small {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.text-muted {
+  color: var(--stone-600);
+}
+
+.text-error {
+  color: var(--red-700);
+}
+
+.text-warning {
+  color: var(--amber-700);
+}
+
+.link {
+  color: var(--orange-700);
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+/* ---------- 5. Components (see components/ui.jsx) ---------- */
+.button {
+  min-height: 44px;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.button-wide {
+  width: 100%;
+}
+
+.button-primary {
+  background: var(--orange-700);
+  color: white;
+}
+
+.button-primary:hover {
+  background: var(--orange-800);
+}
+
+.button-secondary {
+  border: 1px solid var(--stone-400);
+  background: white;
+}
+
+.button-secondary:hover {
+  background: var(--stone-100);
+}
+
+/* An outline, because solid red is too close to the orange main button. */
+.button-danger {
+  border: 1px solid var(--red-700);
+  background: white;
+  color: var(--red-700);
+}
+
+.button-danger:hover {
+  background: var(--red-50);
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.field-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--stone-500);
+  border-radius: 4px;
+  background: white;
+}
+
+.field-input-error {
+  border-color: var(--red-700);
+}
+
+.field-note {
+  margin-top: 4px;
+}
+
+.form-width {
+  max-width: 448px;
+}
+
+.card {
+  padding: 20px;
+  border: 1px solid var(--stone-300);
+  border-radius: 4px;
+  background: white;
+}
+
+.card > h2 {
+  margin-bottom: 12px;
+}
+
+/* A narrow card in the middle of the page, for log in and sign up. */
+.card-form {
+  max-width: 448px;
+  margin: 0 auto;
+}
+
+.form-footer {
+  text-align: center;
+}
+
+.alert {
+  padding: 12px 16px;
+  border-left: 4px solid;
+}
+
+.alert-error {
+  border-color: var(--red-700);
+  background: var(--red-50);
+  color: var(--red-800);
+}
+
+.alert-success {
+  border-color: var(--green-700);
+  background: var(--green-50);
+  color: var(--green-800);
+}
+
+.alert-info {
+  border-color: var(--stone-600);
+  background: var(--stone-100);
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.badge-neutral {
+  background: var(--stone-200);
+}
+
+.badge-success {
+  background: var(--green-100);
+  color: var(--green-800);
+}
+
+.badge-warning {
+  background: var(--amber-100);
+  color: var(--amber-900);
+}
+
+.badge-error {
+  background: var(--red-100);
+  color: var(--red-800);
+}
+
+/* Label and value pairs on the My account page. */
+.details {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  row-gap: 8px;
+}
+
+.details dd {
+  overflow-wrap: anywhere;
+}
+
+/* Colour samples on the Style guide page. */
+.colour-list {
+  display: grid;
+  gap: 12px;
+}
+
+.colour-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.colour-box {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--stone-300);
+  border-radius: 4px;
+}
+
+@media (min-width: 640px) {
+  .colour-list {
+    grid-template-columns: 1fr 1fr;
+  }
 }

@@ -24,7 +24,19 @@ final class Http
         if ($payload === null) {
             self::json(401, ['error' => 'Invalid or expired token']);
         }
-        return ['id' => (int) $payload['sub'], 'role' => (string) ($payload['role'] ?? '')];
+        // Same rule as Node: the role and status come from the database, and a token that was
+        // logged out (its jti is in revoked_tokens) is refused.
+        $query = Db::pdo()->prepare(
+            'SELECT u.id, u.role FROM users u
+             WHERE u.id = ? AND u.is_active
+               AND NOT EXISTS (SELECT 1 FROM revoked_tokens r WHERE r.jti::text = ?)'
+        );
+        $query->execute([(int) $payload['sub'], $payload['jti']]);
+        $user = $query->fetch();
+        if ($user === false) {
+            self::json(401, ['error' => 'Invalid or expired token']);
+        }
+        return ['id' => (int) $user['id'], 'role' => (string) $user['role']];
     }
 
     /** Role-based access control, same rules as the Node API. */

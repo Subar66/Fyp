@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>1. Account and profile</title>
+    <link rel="stylesheet" href="wireframe.css" />
+  </head>
+  <body>
+    <h1>1. Account and profile</h1>
+    <p class="sub">Stories US01, US02, US05. Tasks A4 and RP1.</p>
+    <div class="row">
+      <figure>
+        <figcaption>1. Sign up</figcaption>
+        <div class="screen">
+          <div class="bar"><span>RallyRank</span></div>
+          <div class="body">
+            <div>
+              <label>Full name</label>
+              <div class="in">Player One</div>
+            </div>
+            <div>
+              <label>Email</label>
+              <div class="in">name@example.com</div>
+            </div>
+            <div>
+              <label>Password</label>
+              <div class="in">********</div>
+            </div>
+            <div>
+              <label>Confirm password</label>
+              <div class="in">********</div>
+            </div>
+            <div class="btn main">Create account</div>
+            <p class="center small">Already have an account? <u>Log in</u></p>
+          </div>
+        </div>
+        <p class="note">
+          <b>Rules:</b> errors appear under the field. A used email is rejected. Every new account
+          is a player.
+        </p>
+      </figure>
+      <figure>
+        <figcaption>2. Log in</figcaption>
+        <div class="screen">
+          <div class="bar"><span>RallyRank</span></div>
+          <div class="body">
+            <div>
+              <label>Email</label>
+              <div class="in">name@example.com</div>
+            </div>
+            <div>
+              <label>Password</label>
+              <div class="in">********</div>
+            </div>
+            <div class="msg">Email or password is incorrect.</div>
+            <div class="btn main">Log in</div>
+            <p class="center small">New here? <u>Create an account</u></p>
+          </div>
+        </div>
+        <p class="note">
+          <b>Error state shown.</b> The message does not say which field was wrong.
+        </p>
+      </figure>
+      <figure>
+        <figcaption>3. My profile</figcaption>
+        <div class="screen">
+          <div class="bar"><span>RallyRank</span><span>(2) Me</span></div>
+          <div class="body">
+            <div class="line" style="justify-content: flex-start">
+              <div class="av big"></div>
+              <div>
+                <b>Player One</b>
+                <div class="small">Kathmandu</div>
+                <div class="small">Plays most evenings</div>
+              </div>
+            </div>
+            <table>
+              <tr>
+                <th>Category</th>
+                <th>Played</th>
+                <th>Points</th>
+              </tr>
+              <tr>
+                <td>Singles</td>
+                <td>9</td>
+                <td>120</td>
+              </tr>
+              <tr>
+                <td>Mixed doubles</td>
+                <td>3</td>
+                <td>45</td>
+              </tr>
+            </table>
+            <div class="btn">Match history</div>
+            <div class="btn">Edit profile</div>
+            <div class="btn end">Log out</div>
+          </div>
+          <div class="tabs">
+            <span class="on">Rank</span><span class="">Play</span><span class="">Book</span
+            ><span class="">Shop</span><span class="">Talk</span>
+          </div>
+        </div>
+        <p class="note">Categories with no confirmed match are not listed.</p>
+      </figure>
+      <figure>
+        <figcaption>4. Edit profile</figcaption>
+        <div class="screen">
+          <div class="bar"><span>&lt; Edit profile</span></div>
+          <div class="body">
+            <div class="line">
+              <div class="av big"></div>
+              <div class="btn" style="flex: 1">Change photo</div>
+            </div>
+            <div>
+              <label>Full name</label>
+              <div class="in">Player One</div>
+            </div>
+            <div>
+              <label>Location</label>
+              <div class="in">Kathmandu</div>
+            </div>
+            <div>
+              <label>Gender (needed for doubles)</label>
+              <div class="in">Select</div>
+            </div>
+            <div>
+              <label>About me</label>
+              <div class="in">Plays most evenings</div>
+            </div>
+            <div class="btn main end">Save changes</div>
+          </div>
+        </div>
+        <p class="note">
+          Gender is optional. It is used only to check who can enter men's, women's and mixed
+          doubles.
+        </p>
+      </figure>
+    </div>
+  </body>
+</html>

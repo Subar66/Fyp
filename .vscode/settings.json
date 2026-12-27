@@ -1,20 +1,31 @@
 {
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/.DS_Store": true
+  },
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.expand": false,
+  "explorer.fileNesting.patterns": {
+    "package.json": "package-lock.json, eslint.config.js, .gitignore, .gitattributes, docker-compose.yml, vite.config.js",
+    ".env": ".env.example"
+  },
+  "explorer.compactFolders": false,
+  "workbench.editor.limit.enabled": true,
+  "workbench.editor.limit.value": 8,
+
   "editor.formatOnSave": true,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.tabSize": 2,
   "editor.codeActionsOnSave": { "source.fixAll.eslint": "explicit" },
+  "[php]": { "editor.tabSize": 4, "editor.formatOnSave": false },
+  "[sql]": { "editor.defaultFormatter": null, "editor.formatOnSave": false },
+  "[markdown]": { "editor.formatOnSave": false },
+
   "eslint.useFlatConfig": true,
   "files.eol": "\n",
   "files.insertFinalNewline": true,
   "files.trimTrailingWhitespace": true,
-  "search.exclude": {
-    "**/node_modules": true,
-    "**/dist": true,
-    "package-lock.json": true
-  },
-  "css.lint.unknownAtRules": "ignore",
-  "emmet.includeLanguages": { "javascript": "javascriptreact" },
-  "tailwindCSS.includeLanguages": { "javascript": "javascript", "javascriptreact": "javascript" },
-  "[sql]": { "editor.defaultFormatter": null, "editor.formatOnSave": false },
-  "[markdown]": { "editor.formatOnSave": false }
+  "search.exclude": { "package-lock.json": true },
+  "emmet.includeLanguages": { "javascript": "javascriptreact" }
 }

@@ -2,43 +2,52 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "Dev: start API + client",
-      "type": "shell",
-      "command": "npm run dev",
-      "isBackground": true,
+      "label": "1. Start everything",
+      "detail": "Database and PHP in Docker, then Node and React. Open Docker Desktop first.",
+      "dependsOrder": "sequence",
+      "dependsOn": ["Start database and PHP", "Start Node and React"],
       "problemMatcher": [],
       "group": { "kind": "build", "isDefault": true }
     },
     {
-      "label": "Database: start (Docker)",
-      "type": "shell",
-      "command": "npm run db:up",
-      "problemMatcher": []
-    },
-    {
-      "label": "Database: migrate + seed",
-      "type": "shell",
-      "command": "npm run db:migrate && npm run db:seed",
-      "problemMatcher": []
-    },
-    {
-      "label": "Database: reset (drops all data)",
-      "type": "shell",
-      "command": "npm run db:reset",
-      "problemMatcher": []
-    },
-    {
-      "label": "Test: API",
+      "label": "2. Run tests",
       "type": "shell",
       "command": "npm test",
       "problemMatcher": [],
       "group": { "kind": "test", "isDefault": true }
     },
     {
-      "label": "Lint",
+      "label": "3. Check code (lint)",
       "type": "shell",
       "command": "npm run lint",
       "problemMatcher": []
+    },
+    {
+      "label": "4. Update database (migrate + seed)",
+      "type": "shell",
+      "command": "npm run db:migrate && npm run db:seed",
+      "problemMatcher": []
+    },
+    {
+      "label": "5. Reset database (deletes all data)",
+      "type": "shell",
+      "command": "npm run db:reset",
+      "problemMatcher": []
+    },
+    {
+      "label": "Start database and PHP",
+      "type": "shell",
+      "command": "npm run db:up",
+      "problemMatcher": [],
+      "hide": true
+    },
+    {
+      "label": "Start Node and React",
+      "type": "shell",
+      "command": "npm run dev",
+      "isBackground": true,
+      "problemMatcher": [],
+      "hide": true
     }
   ]
 }

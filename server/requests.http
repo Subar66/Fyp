@@ -4,6 +4,29 @@
 ### Health check
 GET {{baseUrl}}/health
 
+### Log in with a demo account (run this first, the requests below use its token)
+# @name login
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{ "email": "manager@rallyrank.test", "password": "Password123!" }
+
+### Who am I? (Node)
+GET {{baseUrl}}/auth/me
+Authorization: Bearer {{login.response.body.token}}
+
+### Who am I? (PHP checks the same token)
+GET {{baseUrl}}/book/whoami
+Authorization: Bearer {{login.response.body.token}}
+
+### Venue area (PHP) -> 501 for a venue manager, 403 for any other role
+GET {{baseUrl}}/book/manage
+Authorization: Bearer {{login.response.body.token}}
+
+### Log out -> 204. After this, the requests above return 401
+POST {{baseUrl}}/auth/logout
+Authorization: Bearer {{login.response.body.token}}
+
 ### Admin area without a token -> 401
 GET {{baseUrl}}/admin
 
@@ -15,6 +38,3 @@ GET {{baseUrl}}/book
 
 ### Shop module (PHP) -> 501 until built
 GET {{baseUrl}}/shop
-
-### Token check by PHP: needs "Authorization: Bearer <token>" (login arrives with task A4)
-GET {{baseUrl}}/book/whoami

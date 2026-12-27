@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>2. Submit and confirm a match</title>
+    <link rel="stylesheet" href="wireframe.css" />
+  </head>
+  <body>
+    <h1>2. Submit and confirm a match</h1>
+    <p class="sub">
+      Stories US07, US08, US09. Tasks RP2, RP3 and RP4. This is the core RallyRank flow.
+    </p>
+    <div class="row">
+      <figure>
+        <figcaption>5. Enter a match (Player A)</figcaption>
+        <div class="screen">
+          <div class="bar"><span>&lt; New match</span></div>
+          <div class="body">
+            <label>Category</label>
+            <div class="chips">
+              <span class="chip on">Singles</span><span class="chip">Men's</span
+              ><span class="chip">Women's</span><span class="chip">Mixed</span>
+            </div>
+            <div>
+              <label>Opponent</label>
+              <div class="in">Search player name</div>
+            </div>
+            <div>
+              <label>Date played</label>
+              <div class="in">19 Dec 2026</div>
+            </div>
+            <div class="two">
+              <div>
+                <label>My score</label>
+                <div class="in">11</div>
+              </div>
+              <div>
+                <label>Their score</label>
+                <div class="in">7</div>
+              </div>
+            </div>
+            <div class="msg">Points are added only after your opponent confirms.</div>
+            <div class="btn main end">Send for confirmation</div>
+          </div>
+        </div>
+        <p class="note">
+          In doubles, this also asks for a partner and a second opponent. Invalid scores are stopped
+          here and on the server.
+        </p>
+      </figure>
+      <figure>
+        <figcaption>6. Waiting (Player A)</figcaption>
+        <div class="screen">
+          <div class="bar"><span>&lt; Match</span></div>
+          <div class="body">
+            <span class="chip" style="align-self: flex-start">PENDING</span>
+            <div class="line card">
+              <div>
+                <b>Player A</b>
+                <div class="small">You</div>
+              </div>
+              <div class="score">11</div>
+            </div>
+            <div class="line card">
+              <div>
+                <b>Player B</b>
+                <div class="small">Opponent</div>
+              </div>
+              <div class="score">7</div>
+            </div>
+            <div class="msg">Waiting for Player B to confirm. No points have been added yet.</div>
+            <div class="btn end">Back to my matches</div>
+          </div>
+        </div>
+        <p class="note">
+          Player A cannot confirm their own match. In doubles, it stays PENDING until both opponents
+          confirm.
+        </p>
+      </figure>
+      <figure>
+        <figcaption>7. Confirm (Player B)</figcaption>
+        <div class="screen">
+          <div class="bar"><span>&lt; Confirm result</span></div>
+          <div class="body">
+            <p>Player A sent this result:</p>
+            <p class="small">Singles, 19 Dec 2026</p>
+            <div class="line card">
+              <div>
+                <b>Player A</b>
+                <div class="small">Opponent</div>
+              </div>
+              <div class="score">11</div>
+            </div>
+            <div class="line card">
+              <div>
+                <b>Player B</b>
+                <div class="small">You</div>
+              </div>
+              <div class="score">7</div>
+            </div>
+            <div class="btn main end">Yes, this is correct</div>
+            <div class="btn">No, report a problem</div>
+          </div>
+        </div>
+        <p class="note">Opened from a notification. Player B sees the score from their own side.</p>
+      </figure>
+      <figure>
+        <figcaption>8. Dispute (Player B)</figcaption>
+        <div class="screen">
+          <div class="bar"><span>&lt; Report a problem</span></div>
+          <div class="body">
+            <p class="small">Player A 11 - 7 Player B</p>
+            <label>What is wrong?</label>
+            <div class="in">( ) Wrong score</div>
+            <div class="in">( ) We did not play this match</div>
+            <div class="in">( ) Other</div>
+            <div>
+              <label>Explain (required)</label>
+              <div class="in">The score was 11-9...</div>
+            </div>
+            <div class="msg">The match is frozen until an administrator decides.</div>
+            <div class="btn main end">Send to administrator</div>
+          </div>
+        </div>
+        <p class="note">Status changes to DISPUTED. No points are added.</p>
+      </figure>
+      <figure>
+        <figcaption>9. Confirmed (both players)</figcaption>
+        <div class="screen">
+          <div class="bar"><span>&lt; Match</span></div>
+          <div class="body">
+            <span class="chip on" style="align-self: flex-start">CONFIRMED</span>
+            <div class="line card">
+              <div>
+                <b>Player A</b>
+                <div class="small">100 to 130 points</div>
+              </div>
+              <div class="score">11</div>
+            </div>
+            <div class="line card">
+              <div>
+                <b>Player B</b>
+                <div class="small">250 to 235 points</div>
+              </div>
+              <div class="score">7</div>
+            </div>
+            <div class="card">
+              <b>Why these points?</b>
+              <p class="small">
+                Player A was 150 points behind, so this was an upset win: +30 for the winner, -15
+                for the loser.
+              </p>
+            </div>
+            <div class="btn end">See leaderboard</div>
+          </div>
+        </div>
+        <p class="note">Same numbers as worked example 4 in ranking-rules.md.</p>
+      </figure>
+    </div>
+  </body>
+</html>

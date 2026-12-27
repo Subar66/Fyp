@@ -36,6 +36,16 @@ if ($method === 'GET' && $path === '/book/whoami') {
     Http::json(200, ['id' => $user['id'], 'role' => $user['role'], 'verifiedBy' => 'php']);
 }
 
+// ---- role-protected areas: the role check works now, the features come later ---
+if ($method === 'GET' && $path === '/book/manage') {
+    Http::requireRole(Http::authenticate(), 'venue_manager');
+    Http::json(501, ['module' => 'book', 'area' => 'manage', 'status' => 'not_implemented']); // B1
+}
+if ($method === 'GET' && $path === '/shop/manage') {
+    Http::requireRole(Http::authenticate(), 'seller');
+    Http::json(501, ['module' => 'shop', 'area' => 'manage', 'status' => 'not_implemented']); // SH1
+}
+
 // ---- module placeholders (implement in Sprints 4-6) --------------------------
 // TODO Book: venues, court slots, booking, cancellation, history (tasks B1-B4)
 if ($method === 'GET' && $path === '/book') {

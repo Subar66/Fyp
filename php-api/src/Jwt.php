@@ -25,7 +25,10 @@ final class Jwt
         if (!is_array($payload)) {
             return null;
         }
-        if (isset($payload['exp']) && (int) $payload['exp'] < time()) {
+        if (!isset($payload['exp']) || (int) $payload['exp'] <= time()) {
+            return null;
+        }
+        if (!isset($payload['sub']) || !is_string($payload['jti'] ?? null)) {
             return null;
         }
         return $payload;
